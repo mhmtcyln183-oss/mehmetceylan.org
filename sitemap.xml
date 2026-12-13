@@ -1,23 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://mehmetceylan.org/zh/publications/index.html</loc>
+    <lastmod>2026-12-13T20:12:23.160Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetceylan.org/tr/publications/index.html</loc>
+    <lastmod>2026-12-13T20:12:23.157Z</lastmod>
+  </url>
+  <url>
     <loc>https://mehmetceylan.org/publications/aeq-pe-elementary/index.html</loc>
-    <lastmod>2026-10-08T20:56:31.835Z</lastmod>
+    <lastmod>2026-12-13T07:13:25.946Z</lastmod>
   </url>
   <url>
     <loc>https://mehmetceylan.org/es/index.html</loc>
-    <lastmod>2026-10-08T20:56:31.833Z</lastmod>
+    <lastmod>2026-12-13T20:06:50.262Z</lastmod>
   </url>
   <url>
     <loc>https://mehmetceylan.org/index.html</loc>
-    <lastmod>2026-10-08T20:56:31.833Z</lastmod>
+    <lastmod>2026-12-13T20:06:50.262Z</lastmod>
   </url>
   <url>
     <loc>https://mehmetceylan.org/tr/index.html</loc>
-    <lastmod>2026-10-08T20:56:31.839Z</lastmod>
+    <lastmod>2026-12-13T20:09:22.213Z</lastmod>
   </url>
   <url>
     <loc>https://mehmetceylan.org/zh/index.html</loc>
-    <lastmod>2026-10-08T20:56:31.843Z</lastmod>
+    <lastmod>2026-12-13T20:06:50.269Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetceylan.org/publications/index.html</loc>
+    <lastmod>2026-12-13T20:12:23.155Z</lastmod>
+  </url>
+  <url>
+    <loc>https://mehmetceylan.org/es/publications/index.html</loc>
+    <lastmod>2026-12-13T20:12:23.159Z</lastmod>
   </url>
 </urlset>
