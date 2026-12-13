@@ -8,59 +8,167 @@ format:
 ---
 
 ```{=html}
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">跳转到主要内容</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" lang="en">Mehmet Ceylan</a>
-    <nav class="site-nav" aria-label="主导航"><ul><li><a href="index.html" aria-current="page">首页</a></li><li><span class="is-unavailable" aria-disabled="true" title="暂无中文版">研究<span class="sr-only"> (暂无中文版)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="暂无中文版">论文<span class="sr-only"> (暂无中文版)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="暂无中文版">资源<span class="sr-only"> (暂无中文版)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="暂无中文版">关于我<span class="sr-only"> (暂无中文版)</span></span></li></ul></nav>
-    <nav class="lang" aria-label="Language / Dil / Idioma / 语言"><ul><li><a href="../index.html" lang="en" hreflang="en">EN</a></li><li><a href="../tr/index.html" lang="tr" hreflang="tr">TR</a></li><li><a href="../es/index.html" lang="es" hreflang="es">ES</a></li><li><a href="index.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">中文</a></li></ul></nav>
+  <div class="wrap masthead">
+    <a class="brand" href="./" aria-label="首页">Mehmet Ceylan</a>
+    <nav class="site-nav" aria-label="主导航">
+      <ul>
+          <li><a href="./" aria-current="page">首页</a></li>
+          <li><a href="#research">研究</a></li>
+          <li><a href="#featured">论文</a></li>
+          <li><a href="#resources">资源</a></li>
+          <li><a href="#about">关于我</a></li>
+      </ul>
+    </nav>
+    <nav class="lang" aria-label="网站语言">
+      <ul>
+          <li><a href=".././" lang="en" hreflang="en" aria-label="English">EN</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" aria-label="Español">ES</a></li>
+          <li><a href="./" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文" aria-current="true">中文</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
-<main id="main">
-  <div class="wrap">
-    <section class="intro" aria-labelledby="name">
-      <img class="intro__portrait" src="../assets/img/mehmet-ceylan.jpeg" width="168" height="210" alt="Mehmet Ceylan 肖像">
-      <h1 id="name" lang="en">Mehmet Ceylan</h1>
-      <p class="intro__statement">我研究学生在体育课中的情绪体验——<span class="term-pending" title="术语待专家审定">愉快、自豪、厌倦、焦虑</span>——以及教学（包括教学中的<span class="term-pending" title="术语待专家审定">多样性</span>）如何与他们的学习动机和课堂参与相关联。</p>
-      <ul class="intro__affil">
-        <li lang="en"><strong>Research Assistant</strong>, Department of Physical Education and Sport Teaching, Faculty of Sport Sciences, Kırıkkale University</li>
-        <li lang="en"><strong>Visiting Research Scholar</strong>, Division of Kinesiology &amp; Health, University of Wyoming, 2026–2027</li>
+<main id="main" tabindex="-1">
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="hero-copy">
+      <h1 id="name">Mehmet Ceylan</h1>
+      <p class="hero-lead">我研究学生在体育课上的情绪体验，以及教学与他们的学习动机和课堂参与之间的关系。</p>
+      <ul class="affiliations">
+        <li>克勒克卡莱大学研究助理</li>
+        <li>怀俄明大学访问学者，2026–2027 年</li>
       </ul>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
-        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
-        <li><a href="https://osf.io/sbf98">OSF</a></li>
-        <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
-      </ul>
-      <div class="intro__status">
-        <p class="status-note">本站其他栏目目前仅提供英文版。 <a href="../index.html" hreflang="en">前往英文网站</a></p>
-        <p class="status-note">带虚线下划线的术语正在等待专家审定。职称与院系名称在审定前以英文显示。</p>
+      <div class="hero-links">
+        <a href="#research" class="text-link">研究</a>
+        <a href="#featured" class="text-link">论文</a>
       </div>
-    </section>
-  </div>
+    </div>
+    <div class="portrait-field">
+      <img src="../assets/img/mehmet-ceylan.webp" width="224" height="280" alt="Mehmet Ceylan 的肖像">
+    </div>
+  </section>
+
+  <section id="research" class="research-section" aria-labelledby="h-research">
+    <div class="wrap section-layout">
+      <h2 id="h-research">研究</h2>
+      <ul class="section-list">
+        <li class="research-entry">
+          <h3>体育课中的情绪</h3>
+          <div>
+            <p>我研究学生何时会感到愉悦、自豪、厌倦或焦虑，以及这些情绪与他们感受到的掌控程度和对体育课的重视程度有何关系。</p>
+            <a href="#pub-aeq-pe-es" class="text-link">AEQ-PE-ES ??</a>
+          </div>
+        </li>
+        <li class="research-entry">
+          <h3>教学中的多样性</h3>
+          <div>
+            <p>我研究变换任务、器材和分组方式与学生的动机和课堂参与有何关系，也探讨多样性是否与自主、胜任和关系需要一样，属于基本心理需要。</p>
+            <a href="#measure-vsos-pe" class="text-link">VSOS-PE ????</a>
+          </div>
+        </li>
+        <li class="research-entry">
+          <h3>测量情绪和教学行为</h3>
+          <div>
+            <p>我为体育教育改编问卷并开发观察工具。其中一份已发表的问卷使用图示，帮助小学三、四年级学生表达自己在体育课上的感受。</p>
+            <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES ??</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="featured" class="publication-section" aria-labelledby="h-featured">
+    <div class="wrap section-layout">
+      <h2 id="h-featured">论文</h2>
+      <div class="section-list">
+        <article id="pub-aeq-pe-es" class="featured-publication">
+          <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
+          <h3><a href="../publications/aeq-pe-elementary/" lang="en">The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</a></h3>
+          <p>我们改编了一份带图示的简短问卷，用于了解小学生在体育课上的愉悦、焦虑和厌倦，并在 772 名三、四年级学生中进行了检验。</p>
+          <div class="actions">
+            <a href="../publications/aeq-pe-elementary/" hreflang="en">论文通俗摘要（英文）</a>
+            <a href="https://doi.org/10.21449/ijate.1730488">期刊论文（DOI）</a>
+            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">????</a>
+            <a href="https://osf.io/85q9w/">OSF 上的数据与材料</a>
+          </div>
+        </article>
+        <article class="secondary-publication">
+          <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Journal of Sport Sciences Research</span>, 9(2), 2024</p>
+          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education (AEQ-PE) to the Turkish language</h3>
+          <p>我们把一份用于测量体育课成就情绪的问卷改编为土耳其语版本。</p>
+          <div class="actions"><a href="https://doi.org/10.25307/jssr.1416025">阅读土耳其语版问卷改编论文</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="resource-section" aria-labelledby="h-resources">
+    <div class="wrap section-layout">
+      <h2 id="h-resources">资源</h2>
+      <ul class="section-list">
+        <li id="measure-aeq-pe-es" class="resource-entry">
+          <div><h3>AEQ-PE-ES</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education-Elementary School</p></div>
+          <div>
+            <p>测量体育课上的愉悦、焦虑和厌倦，配有适合小学三、四年级学生的图示。</p>
+            <p class="resource-evidence">发表于 2026 年。效度研究纳入了 772 名三、四年级学生。</p>
+            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">打开 AEQ-PE-ES 的附录 1</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">??????????</a></div>
+          </div>
+        </li>
+        <li id="measure-aeq-pe-turkish" class="resource-entry">
+          <div><h3>AEQ-PE</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education</p></div>
+          <div>
+            <p>测量体育课中的成就情绪，由 Fierro-Suero、Almagro 和 Sáenz-López 的问卷改编为土耳其语。</p>
+            <p class="resource-evidence">发表于 2024 年。效度证据适用于土耳其语版本。</p>
+            <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">打开土耳其语版 AEQ-PE 的附录 1</a>
+          </div>
+        </li>
+        <li id="measure-vsos-pe" class="resource-entry">
+          <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
+          <div>
+            <p>用结构化观察记录教师如何在体育课上变换活动和任务。</p>
+            <p class="resource-evidence">试行版本正在开发，尚未完成效度验证，也未开放使用。</p>
+
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about-section" aria-labelledby="h-now">
+    <div class="wrap section-layout">
+      <h2 id="h-now">关于我</h2>
+      <div class="bio">
+        <p>我是克勒克卡莱大学体育科学学院体育教育与运动教学系的研究助理。</p>
+        <p>2026 年 8 月至 2027 年 4 月，我在怀俄明大学运动学与健康学部担任访问学者，与 Kelly L. Simonton 博士合作。这次访学得到 TÜBİTAK 2214-A 国际博士研究奖学金的支持。</p>
+        <p>欢迎对成就情绪、教学多样性或体育测量工具跨语言改编感兴趣的研究者和体育教师与我联系。</p>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-name" lang="en">Mehmet Ceylan</div>
+  <div class="wrap footer-layout">
     <div>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
-        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
-        <li><a href="https://osf.io/sbf98">OSF</a></li>
-        <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
-      </ul>
-      <ul class="contact-list" aria-label="电子邮件地址">
+      <h2>联系方式</h2>
+      <ul class="contact-list">
         <li><span>Kırıkkale</span><a href="mailto:mehmetceylan@kku.edu.tr">mehmetceylan@kku.edu.tr</a></li>
         <li><span>Wyoming</span><a href="mailto:mceylan@uwyo.edu">mceylan@uwyo.edu</a></li>
         <li><span>个人</span><a href="mailto:mhmtcyln183@gmail.com">mhmtcyln183@gmail.com</a></li>
       </ul>
-      <p>本站文字采用 CC BY 4.0 许可。最后更新：2026年10月8日。</p>
     </div>
+    <div>
+      <h2>学术主页</h2>
+      <ul class="profiles">
+          <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
+          <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
+          <li><a href="https://osf.io/sbf98">OSF</a></li>
+          <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="site-credit">网站文字许可 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   </div>
 </footer>
 ```
-

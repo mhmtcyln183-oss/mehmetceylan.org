@@ -1,0 +1,10 @@
+body { width: 1200px; height: 630px; border-left: 16px solid var(--clay); }
+main { display: grid; align-content: center; align-items: center; gap: 1.6rem 3.75rem; height: 100%; padding: 4.5rem 5rem; }
+.profile-card main { grid-template-columns: minmax(0, 1fr) 220px; }
+h1 { font-size: 5rem; line-height: 1; letter-spacing: -.03em; }
+p { max-width: 29ch; font: 500 2.2rem/1.2 var(--serif); }
+img { grid-column: 2; grid-row: 1 / span 2; width: 220px; height: 275px; object-fit: cover; }
+footer { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 2rem; border-top: 1px solid var(--rule); padding-top: 1rem; font-size: 1.4rem; }
+.article-card { background: var(--navy); color: var(--white); }
+.article-card h1 { max-width: 22ch; font-size: 4.45rem; }
+.article-card p { max-width: initial; color: var(--navy-soft); }

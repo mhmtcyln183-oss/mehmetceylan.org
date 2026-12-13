@@ -8,59 +8,167 @@ format:
 ---
 
 ```{=html}
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Ir al contenido principal</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" lang="en">Mehmet Ceylan</a>
-    <nav class="site-nav" aria-label="Navegación principal"><ul><li><a href="index.html" aria-current="page">Inicio</a></li><li><span class="is-unavailable" aria-disabled="true" title="aún no disponible en español">Investigación<span class="sr-only"> (aún no disponible en español)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="aún no disponible en español">Publicaciones<span class="sr-only"> (aún no disponible en español)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="aún no disponible en español">Recursos<span class="sr-only"> (aún no disponible en español)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="aún no disponible en español">Sobre mí<span class="sr-only"> (aún no disponible en español)</span></span></li></ul></nav>
-    <nav class="lang" aria-label="Language / Dil / Idioma / 语言"><ul><li><a href="../index.html" lang="en" hreflang="en">EN</a></li><li><a href="../tr/index.html" lang="tr" hreflang="tr">TR</a></li><li><a href="index.html" lang="es" hreflang="es" aria-current="true">ES</a></li><li><a href="../zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a></li></ul></nav>
+  <div class="wrap masthead">
+    <a class="brand" href="./" aria-label="Inicio">Mehmet Ceylan</a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <ul>
+          <li><a href="./" aria-current="page">Inicio</a></li>
+          <li><a href="#research">Investigación</a></li>
+          <li><a href="#featured">Publicaciones</a></li>
+          <li><a href="#resources">Recursos</a></li>
+          <li><a href="#about">Sobre mí</a></li>
+      </ul>
+    </nav>
+    <nav class="lang" aria-label="Idioma del sitio">
+      <ul>
+          <li><a href=".././" lang="en" hreflang="en" aria-label="English">EN</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></li>
+          <li><a href="./" lang="es" hreflang="es" aria-label="Español" aria-current="true">ES</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
-<main id="main">
-  <div class="wrap">
-    <section class="intro" aria-labelledby="name">
-      <img class="intro__portrait" src="../assets/img/mehmet-ceylan.jpeg" width="168" height="210" alt="Retrato de Mehmet Ceylan">
-      <h1 id="name" lang="en">Mehmet Ceylan</h1>
-      <p class="intro__statement">Estudio cómo se sienten los estudiantes en educación física —⁠<span class="term-pending" title="Término pendiente de revisión experta">disfrute, orgullo, aburrimiento, ansiedad</span>— y cómo la enseñanza, incluida la <span class="term-pending" title="Término pendiente de revisión experta">variedad</span> que ofrece, se relaciona con su motivación y su participación.</p>
-      <ul class="intro__affil">
-        <li lang="en"><strong>Research Assistant</strong>, Department of Physical Education and Sport Teaching, Faculty of Sport Sciences, Kırıkkale University</li>
-        <li lang="en"><strong>Visiting Research Scholar</strong>, Division of Kinesiology &amp; Health, University of Wyoming, 2026–2027</li>
+<main id="main" tabindex="-1">
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="hero-copy">
+      <h1 id="name">Mehmet Ceylan</h1>
+      <p class="hero-lead">Estudio cómo se siente el alumnado en educación física y cómo se relaciona la enseñanza con su motivación y participación.</p>
+      <ul class="affiliations">
+        <li>Investigador asistente, Universidad de Kırıkkale</li>
+        <li>Investigador visitante, Universidad de Wyoming, 2026–2027</li>
       </ul>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
-        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
-        <li><a href="https://osf.io/sbf98">OSF</a></li>
-        <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
-      </ul>
-      <div class="intro__status">
-        <p class="status-note">Las demás secciones del sitio solo están disponibles en inglés por ahora. <a href="../index.html" hreflang="en">Ir al sitio en inglés</a></p>
-        <p class="status-note">Los términos con subrayado punteado están pendientes de revisión experta. Los cargos y departamentos se muestran en inglés hasta su aprobación.</p>
+      <div class="hero-links">
+        <a href="#research" class="text-link">Investigación</a>
+        <a href="#featured" class="text-link">Publicaciones</a>
       </div>
-    </section>
-  </div>
+    </div>
+    <div class="portrait-field">
+      <img src="../assets/img/mehmet-ceylan.webp" width="224" height="280" alt="Retrato de Mehmet Ceylan">
+    </div>
+  </section>
+
+  <section id="research" class="research-section" aria-labelledby="h-research">
+    <div class="wrap section-layout">
+      <h2 id="h-research">Investigación</h2>
+      <ul class="section-list">
+        <li class="research-entry">
+          <h3>Emociones en educación física</h3>
+          <div>
+            <p>Estudio cuándo el alumnado siente disfrute, orgullo, aburrimiento o ansiedad y cómo se relacionan esas emociones con el control que percibe y el valor que atribuye a la clase.</p>
+            <a href="#pub-aeq-pe-es" class="text-link">Estudio del AEQ-PE-ES</a>
+          </div>
+        </li>
+        <li class="research-entry">
+          <h3>Variedad en la enseñanza</h3>
+          <div>
+            <p>Estudio cómo se relacionan los cambios de tareas, materiales y agrupamientos con la motivación y la participación. También investigo si la variedad funciona como una necesidad psicológica básica, junto con la autonomía, la competencia y la vinculación.</p>
+            <a href="#measure-vsos-pe" class="text-link">Herramienta de observaci?n VSOS-PE</a>
+          </div>
+        </li>
+        <li class="research-entry">
+          <h3>Medir las emociones y la enseñanza</h3>
+          <div>
+            <p>Adapto cuestionarios de educación física y desarrollo herramientas de observación. Uno de los cuestionarios publicados utiliza apoyos visuales para que el alumnado de 3.º y 4.º de primaria pueda expresar cómo se siente en clase.</p>
+            <a href="#measure-aeq-pe-es" class="text-link">Cuestionario AEQ-PE-ES</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="featured" class="publication-section" aria-labelledby="h-featured">
+    <div class="wrap section-layout">
+      <h2 id="h-featured">Publicaciones</h2>
+      <div class="section-list">
+        <article id="pub-aeq-pe-es" class="featured-publication">
+          <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
+          <h3><a href="../publications/aeq-pe-elementary/" lang="en">The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</a></h3>
+          <p>Adaptamos un cuestionario breve con apoyos visuales sobre disfrute, ansiedad y aburrimiento en educación física. Lo probamos con 772 escolares de 3.º y 4.º de primaria.</p>
+          <div class="actions">
+            <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a>
+            <a href="https://doi.org/10.21449/ijate.1730488">Artículo en la revista (DOI)</a>
+            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">C?mo citar</a>
+            <a href="https://osf.io/85q9w/">Datos y materiales en OSF</a>
+          </div>
+        </article>
+        <article class="secondary-publication">
+          <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Journal of Sport Sciences Research</span>, 9(2), 2024</p>
+          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education (AEQ-PE) to the Turkish language</h3>
+          <p>Adaptamos al turco un cuestionario sobre emociones de logro en educación física.</p>
+          <div class="actions"><a href="https://doi.org/10.25307/jssr.1416025">Leer el artículo sobre la adaptación al turco</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="resource-section" aria-labelledby="h-resources">
+    <div class="wrap section-layout">
+      <h2 id="h-resources">Recursos</h2>
+      <ul class="section-list">
+        <li id="measure-aeq-pe-es" class="resource-entry">
+          <div><h3>AEQ-PE-ES</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education-Elementary School</p></div>
+          <div>
+            <p>Disfrute, ansiedad y aburrimiento en educación física, con apoyos visuales para 3.º y 4.º de primaria.</p>
+            <p class="resource-evidence">Publicado en 2026. El estudio de validación incluyó a 772 escolares de esos dos cursos.</p>
+            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Abrir el apéndice 1 del AEQ-PE-ES</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del art?culo (en ingl?s)</a></div>
+          </div>
+        </li>
+        <li id="measure-aeq-pe-turkish" class="resource-entry">
+          <div><h3>AEQ-PE</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education</p></div>
+          <div>
+            <p>Emociones de logro en educación física. Adaptación al turco del cuestionario de Fierro-Suero, Almagro y Sáenz-López.</p>
+            <p class="resource-evidence">Publicado en 2024. La evidencia de validez corresponde a la versión en turco.</p>
+            <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">Abrir el apéndice 1 del AEQ-PE en turco</a>
+          </div>
+        </li>
+        <li id="measure-vsos-pe" class="resource-entry">
+          <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
+          <div>
+            <p>Observación estructurada de cómo el profesorado varía las actividades y las tareas en educación física.</p>
+            <p class="resource-evidence">Versión piloto en desarrollo, pendiente de validación y aún no disponible para su uso.</p>
+
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about-section" aria-labelledby="h-now">
+    <div class="wrap section-layout">
+      <h2 id="h-now">Sobre mí</h2>
+      <div class="bio">
+        <p>Soy investigador asistente en el Departamento de Enseñanza de la Educación Física y el Deporte, en la Facultad de Ciencias del Deporte de la Universidad de Kırıkkale.</p>
+        <p>Entre agosto de 2026 y abril de 2027 soy investigador visitante en la División de Kinesiología y Salud de la Universidad de Wyoming, donde trabajo con el Dr. Kelly L. Simonton. Mi estancia cuenta con el apoyo de la beca TÜBİTAK 2214-A para investigación doctoral internacional.</p>
+        <p>Pueden escribirme tanto investigadores como docentes de educación física interesados en las emociones de logro, la variedad en la enseñanza o la adaptación de instrumentos a otras lenguas.</p>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-name" lang="en">Mehmet Ceylan</div>
+  <div class="wrap footer-layout">
     <div>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
-        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
-        <li><a href="https://osf.io/sbf98">OSF</a></li>
-        <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
-      </ul>
-      <ul class="contact-list" aria-label="Direcciones de correo electrónico">
+      <h2>Contacto</h2>
+      <ul class="contact-list">
         <li><span>Kırıkkale</span><a href="mailto:mehmetceylan@kku.edu.tr">mehmetceylan@kku.edu.tr</a></li>
         <li><span>Wyoming</span><a href="mailto:mceylan@uwyo.edu">mceylan@uwyo.edu</a></li>
         <li><span>Personal</span><a href="mailto:mhmtcyln183@gmail.com">mhmtcyln183@gmail.com</a></li>
       </ul>
-      <p>Los textos del sitio tienen licencia CC BY 4.0. Última actualización: 8 de octubre de 2026.</p>
     </div>
+    <div>
+      <h2>Perfiles académicos</h2>
+      <ul class="profiles">
+          <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
+          <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
+          <li><a href="https://osf.io/sbf98">OSF</a></li>
+          <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="site-credit">Licencia de los textos del sitio <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   </div>
 </footer>
 ```
-

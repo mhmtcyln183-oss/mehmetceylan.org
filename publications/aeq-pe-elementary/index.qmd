@@ -11,16 +11,31 @@ format:
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../../index.html" lang="en">Mehmet Ceylan</a>
-    <nav class="site-nav" aria-label="Main navigation"><ul><li><a href="../../index.html">Home</a></li><li><a href="../../index.html#research">Research</a></li><li><a href="../../index.html#featured" aria-current="page">Publications</a></li><li><a href="../../index.html#resources">Resources</a></li><li><a href="../../index.html#about">About</a></li></ul></nav>
-    <nav class="lang" aria-label="Language / Dil / Idioma / 语言"><ul><li><a href="index.html" lang="en" hreflang="en" aria-current="true">EN</a></li><li><span class="is-unavailable" aria-disabled="true" title="henüz Türkçe değil" lang="tr">TR<span class="sr-only"> (henüz Türkçe değil)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="aún no disponible en español" lang="es">ES<span class="sr-only"> (aún no disponible en español)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="暂无中文版" lang="zh-Hans">中文<span class="sr-only"> (暂无中文版)</span></span></li></ul></nav>
+    <a class="brand" href="../../">Mehmet Ceylan</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="../../">Home</a></li>
+        <li><a href="../../#research">Research</a></li>
+        <li><a href="../../#featured" aria-current="location">Publications</a></li>
+        <li><a href="../../#resources">Resources</a></li>
+        <li><a href="../../#about">About</a></li>
+      </ul>
+    </nav>
+    <nav class="lang" aria-label="Publications by language">
+      <ul>
+        <li><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></li>
+        <li><a href="../../tr/#featured" lang="tr" hreflang="tr" aria-label="Türkçe yayınlar">TR</a></li>
+        <li><a href="../../es/#featured" lang="es" hreflang="es" aria-label="Publicaciones en español">ES</a></li>
+        <li><a href="../../zh/#featured" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文论文列表">中文</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
   <div class="wrap">
     <article class="pub-page">
       <header class="pub-head">
-        <a class="crumb" href="../../index.html#featured">Publications</a>
+        <a class="crumb" href="../../#featured">All selected publications</a>
         <h1>The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</h1>
         <p class="authors">Mehmet Ceylan, <a href="https://orcid.org/0009-0004-5674-8189">Kevser Ceylan</a>, <a href="https://orcid.org/0000-0003-2289-1257">Oğuzhan Yoncalık</a></p>
       </header>
@@ -30,7 +45,12 @@ format:
           <div><dt>Journal</dt><dd>International Journal of Assessment Tools in Education, 2026</dd></div>
           <div><dt>DOI</dt><dd class="doi"><a href="https://doi.org/10.21449/ijate.1730488">10.21449/ijate.1730488</a></dd></div>
         </dl>
-        <div class="btns"><a class="btn btn--primary" href="https://doi.org/10.21449/ijate.1730488">Read the article</a></div>
+        <div class="btns">
+          <a class="btn btn--primary" href="https://doi.org/10.21449/ijate.1730488">Read the article</a>
+          <a class="btn" href="#cite">Cite this paper</a>
+          <a class="btn" href="#data">Data and materials</a>
+          <a class="btn" href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Questionnaire in Appendix 1</a>
+        </div>
       </section>
 
       <section class="pub-brief" aria-labelledby="in-brief">
@@ -48,12 +68,6 @@ format:
           <div><dt>Access</dt><dd>Open access; CC BY 4.0</dd></div>
           <div><dt>Themes</dt><dd>Achievement emotions; measurement and psychometrics</dd></div>
         </dl>
-        <div class="btns">
-          <a class="btn" href="#cite">Cite</a>
-          <a class="btn" href="#data">Data and materials</a>
-          <a class="btn" href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Use this measure<span class="sr-only"> in Appendix 1 of the open-access article</span></a>
-        </div>
-        <p class="status-note">Summary drafted from the published article. Awaiting author approval.</p>
       </section>
 
       <div class="pub-body">
@@ -142,34 +156,53 @@ ER  - </pre></details>
   </div>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-name" lang="en">Mehmet Ceylan</div>
+  <div class="wrap footer-layout">
     <div>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><span>Kırıkkale</span><a href="mailto:mehmetceylan@kku.edu.tr">mehmetceylan@kku.edu.tr</a></li>
+        <li><span>Wyoming</span><a href="mailto:mceylan@uwyo.edu">mceylan@uwyo.edu</a></li>
+        <li><span>Personal</span><a href="mailto:mhmtcyln183@gmail.com">mhmtcyln183@gmail.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Academic profiles</h2>
+      <ul class="profiles">
+        <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
         <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
         <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
         <li><a href="https://osf.io/sbf98">OSF</a></li>
         <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
         <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
       </ul>
-      <ul class="contact-list" aria-label="Email addresses">
-        <li><span>Kırıkkale</span><a href="mailto:mehmetceylan@kku.edu.tr">mehmetceylan@kku.edu.tr</a></li>
-        <li><span>Wyoming</span><a href="mailto:mceylan@uwyo.edu">mceylan@uwyo.edu</a></li>
-        <li><span>Personal</span><a href="mailto:mhmtcyln183@gmail.com">mhmtcyln183@gmail.com</a></li>
-      </ul>
-      <p>Site text is licensed CC BY 4.0. Last updated 8 October 2026.</p>
     </div>
+    <p class="site-credit">Site text is licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   </div>
 </footer>
 <script>
-  document.querySelectorAll('[data-copy]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var text = document.querySelector(btn.dataset.copy).innerText, status = document.getElementById('copy-status');
-      navigator.clipboard.writeText(text).then(function () {
-        btn.textContent = 'Copied'; status.textContent = 'Citation copied';
-        setTimeout(function () { btn.textContent = 'Copy APA citation'; }, 2000);
-      }, function () { btn.textContent = 'Copy failed'; });
+  document.querySelectorAll('[data-copy]').forEach(function (button) {
+    var citation = document.querySelector(button.dataset.copy);
+    var status = document.getElementById('copy-status');
+    var resetTimer;
+    button.addEventListener('click', async function () {
+      clearTimeout(resetTimer);
+      try {
+        await navigator.clipboard.writeText(citation.innerText);
+        button.textContent = 'Copied';
+        status.textContent = 'Citation copied';
+      } catch {
+        var selection = window.getSelection();
+        var range = document.createRange();
+        range.selectNodeContents(citation);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        button.textContent = 'Citation selected';
+        status.textContent = 'Citation selected. Use your device’s copy command.';
+      }
+      resetTimer = setTimeout(function () {
+        button.textContent = 'Copy APA citation';
+        status.textContent = '';
+      }, 2500);
     });
   });
 </script>

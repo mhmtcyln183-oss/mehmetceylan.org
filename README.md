@@ -1,6 +1,6 @@
 # Mehmet Ceylan akademik web sitesi
 
-Bu klasör, onaylanan Round 4.1 “Margin” tasarımının Quarto kaynak projesidir. Site GitHub Pages üzerinden `mehmetceylan.org` alan adında yayımlanmak üzere yapılandırılmıştır.
+Bu depo Mehmet Ceylan’ın akademik sitesinin Quarto kaynak projesidir. Ana sayfa İngilizce, Türkçe, İspanyolca ve basitleştirilmiş Çince sunulur. AEQ-PE-ES yayın özeti İngilizcedir. Site GitHub Pages üzerinden `mehmetceylan.org` alan adında yayımlanmak üzere yapılandırılmıştır.
 
 ## Yerel önizleme
 
@@ -33,9 +33,9 @@ Bu profil axe-core sonuçlarını tarayıcı konsoluna JSON olarak yazar; varsay
 - `CNAME` dosyası `mehmetceylan.org` alan adını GitHub Pages yayınına taşır.
 - `_quarto-staging.yml`, gerektiğinde varsayılan GitHub Pages adresinde deneme yayını almak için korunur.
 
-## Sonraki tasarım turu
+## Doğrulama ve içerik
 
-- “Çalışmalar / Research” bölümüne mevcut Margin yönünü bozmadan daha fazla renk ve görsel ayrım eklemek.
+Quarto renderından sonra PowerShell’de `.\scripts\check-site.ps1` komutunu çalıştırın. Betik beş rotayı, yerel bağlantıları, dil ve canonical etiketlerini, üretim indeksleme ayarlarını ve yayın içeriğini kontrol eder.
 
-Onaylanan portre, üç iletişim adresi, Web of Science/ResearchGate/LinkedIn bağlantıları, Ağustos 2026–Nisan 2027 ziyaret tarihleri ve TÜBİTAK 2214-A destek ifadesi eklenmiştir. AEQ-PE-ES ve Türkçe AEQ-PE ölçekleri yeniden barındırılmadan, CC BY 4.0 lisanslı resmî makalelerin Ek 1 bölümlerine bağlanmıştır; AEQ-PE-ES için OSF bağlantısı veri, kod kitabı ve analiz çıktıları amacıyla korunmuştur.
+AEQ-PE-ES ve Türkçe AEQ-PE ölçekleri CC BY 4.0 lisanslı resmî makalelerin Ek 1 bölümlerine bağlıdır. AEQ-PE-ES verisi, kod kitabı ve analiz çıktıları OSF bağlantısında yer alır.
 

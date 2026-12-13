@@ -8,59 +8,167 @@ format:
 ---
 
 ```{=html}
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">Ana içeriğe geç</a>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" lang="en">Mehmet Ceylan</a>
-    <nav class="site-nav" aria-label="Ana menü"><ul><li><a href="index.html" aria-current="page">Ana Sayfa</a></li><li><span class="is-unavailable" aria-disabled="true" title="henüz Türkçe değil">Araştırma<span class="sr-only"> (henüz Türkçe değil)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="henüz Türkçe değil">Yayınlar<span class="sr-only"> (henüz Türkçe değil)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="henüz Türkçe değil">Kaynaklar<span class="sr-only"> (henüz Türkçe değil)</span></span></li><li><span class="is-unavailable" aria-disabled="true" title="henüz Türkçe değil">Hakkımda<span class="sr-only"> (henüz Türkçe değil)</span></span></li></ul></nav>
-    <nav class="lang" aria-label="Language / Dil / Idioma / 语言"><ul><li><a href="../index.html" lang="en" hreflang="en">EN</a></li><li><a href="index.html" lang="tr" hreflang="tr" aria-current="true">TR</a></li><li><a href="../es/index.html" lang="es" hreflang="es">ES</a></li><li><a href="../zh/index.html" lang="zh-Hans" hreflang="zh-Hans">中文</a></li></ul></nav>
+  <div class="wrap masthead">
+    <a class="brand" href="./" aria-label="Ana sayfa">Mehmet Ceylan</a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <ul>
+          <li><a href="./" aria-current="page">Ana sayfa</a></li>
+          <li><a href="#research">Araştırma</a></li>
+          <li><a href="#featured">Yayınlar</a></li>
+          <li><a href="#resources">Kaynaklar</a></li>
+          <li><a href="#about">Hakkımda</a></li>
+      </ul>
+    </nav>
+    <nav class="lang" aria-label="Site dili">
+      <ul>
+          <li><a href=".././" lang="en" hreflang="en" aria-label="English">EN</a></li>
+          <li><a href="./" lang="tr" hreflang="tr" aria-label="Türkçe" aria-current="true">TR</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" aria-label="Español">ES</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
-<main id="main">
-  <div class="wrap">
-    <section class="intro" aria-labelledby="name">
-      <img class="intro__portrait" src="../assets/img/mehmet-ceylan.jpeg" width="168" height="210" alt="Mehmet Ceylan’ın portresi">
-      <h1 id="name" lang="en">Mehmet Ceylan</h1>
-      <p class="intro__statement">Beden eğitiminde öğrencilerin neler hissettiğini (<span class="term-pending" title="Terim uzman onayı bekliyor">keyif, gurur, sıkılma, kaygı</span>) ve öğretimin, özellikle sunduğu çeşitliliğin, öğrencilerin motivasyonu ve derse katılımıyla nasıl ilişkili olduğunu araştırıyorum.</p>
-      <ul class="intro__affil">
-        <li><strong><span class="term-pending" title="Terim uzman onayı bekliyor">Araştırma Görevlisi</span></strong>, <span class="term-pending" title="Terim uzman onayı bekliyor">Beden Eğitimi ve Spor Öğretmenliği Bölümü, Spor Bilimleri Fakültesi</span>, Kırıkkale Üniversitesi</li>
-        <li lang="en"><strong>Visiting Research Scholar</strong>, Division of Kinesiology &amp; Health, University of Wyoming, 2026–2027</li>
+<main id="main" tabindex="-1">
+  <section class="hero wrap" aria-labelledby="name">
+    <div class="hero-copy">
+      <h1 id="name">Mehmet Ceylan</h1>
+      <p class="hero-lead">Beden eğitimi dersinde öğrencilerin neler hissettiğini ve öğretimin öğrencilerin motivasyonu ve derse katılımıyla nasıl ilişkili olduğunu araştırıyorum.</p>
+      <ul class="affiliations">
+        <li>Araştırma Görevlisi, Kırıkkale Üniversitesi</li>
+        <li>Misafir Araştırmacı, Wyoming Üniversitesi, 2026–2027</li>
       </ul>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
-        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
-        <li><a href="https://osf.io/sbf98">OSF</a></li>
-        <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
-      </ul>
-      <div class="intro__status">
-        <p class="status-note">Sitenin diğer bölümleri şimdilik yalnızca İngilizce. <a href="../index.html" hreflang="en">İngilizce siteye geç</a></p>
-        <p class="status-note">Noktalı alt çizgili ifadeler uzman onayı bekliyor.</p>
+      <div class="hero-links">
+        <a href="#research" class="text-link">Araştırma</a>
+        <a href="#featured" class="text-link">Yayınlar</a>
       </div>
-    </section>
-  </div>
+    </div>
+    <div class="portrait-field">
+      <img src="../assets/img/mehmet-ceylan.webp" width="224" height="280" alt="Mehmet Ceylan’ın portresi">
+    </div>
+  </section>
+
+  <section id="research" class="research-section" aria-labelledby="h-research">
+    <div class="wrap section-layout">
+      <h2 id="h-research">Araştırma</h2>
+      <ul class="section-list">
+        <li class="research-entry">
+          <h3>Beden eğitiminde duygular</h3>
+          <div>
+            <p>Öğrencilerin ne zaman keyif, gurur, sıkılma veya kaygı yaşadığını ve bu duyguların derste algıladıkları kontrol ve derse verdikleri değerle ilişkisini inceliyorum.</p>
+            <a href="#pub-aeq-pe-es" class="text-link">AEQ-PE-ES ?al??mas?</a>
+          </div>
+        </li>
+        <li class="research-entry">
+          <h3>Öğretimde çeşitlilik</h3>
+          <div>
+            <p>Görevleri, ekipmanı ve grupları değiştirmenin motivasyon ve katılımla nasıl ilişkili olduğunu araştırıyorum. Ayrıca çeşitliliğin özerklik, yeterlik ve ilişkili olmanın yanında temel bir psikolojik ihtiyaç olarak işlev görüp görmediğini inceliyorum.</p>
+            <a href="#measure-vsos-pe" class="text-link">VSOS-PE g?zlem arac?</a>
+          </div>
+        </li>
+        <li class="research-entry">
+          <h3>Duyguları ve öğretimi ölçmek</h3>
+          <div>
+            <p>Beden eğitimi için ölçekler uyarlıyor ve gözlem araçları geliştiriyorum. Yayımlanan ölçeklerden biri, 3. ve 4. sınıf öğrencilerinin derste ne hissettiklerini görsel destekle ifade etmelerine yardımcı oluyor.</p>
+            <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES ?l?e?i</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="featured" class="publication-section" aria-labelledby="h-featured">
+    <div class="wrap section-layout">
+      <h2 id="h-featured">Yayınlar</h2>
+      <div class="section-list">
+        <article id="pub-aeq-pe-es" class="featured-publication">
+          <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
+          <h3><a href="../publications/aeq-pe-elementary/" lang="en">The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</a></h3>
+          <p>İlkokul 3. ve 4. sınıf beden eğitimi derslerinde keyif, kaygı ve sıkılmayı ölçen kısa, görsel destekli bir ölçeği uyarladık ve 772 çocukla sınadık.</p>
+          <div class="actions">
+            <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a>
+            <a href="https://doi.org/10.21449/ijate.1730488">Dergi makalesi (DOI)</a>
+            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">At?f bilgisi</a>
+            <a href="https://osf.io/85q9w/">OSF’de veri ve materyaller</a>
+          </div>
+        </article>
+        <article class="secondary-publication">
+          <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Journal of Sport Sciences Research</span>, 9(2), 2024</p>
+          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education (AEQ-PE) to the Turkish language</h3>
+          <p>Beden eğitiminde başarı duygularını ölçen bir ölçeği Türkçeye uyarladık.</p>
+          <div class="actions"><a href="https://doi.org/10.25307/jssr.1416025">Türkçe uyarlama makalesini oku</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="resource-section" aria-labelledby="h-resources">
+    <div class="wrap section-layout">
+      <h2 id="h-resources">Kaynaklar</h2>
+      <ul class="section-list">
+        <li id="measure-aeq-pe-es" class="resource-entry">
+          <div><h3>AEQ-PE-ES</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education-Elementary School</p></div>
+          <div>
+            <p>Beden eğitiminde keyif, kaygı ve sıkılma. 3. ve 4. sınıflar için görsel destekli.</p>
+            <p class="resource-evidence">2026’da yayımlandı. Geçerlik çalışmasına 3. ve 4. sınıftan 772 çocuk katıldı.</p>
+            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">AEQ-PE-ES için Ek 1’i aç</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale ?zeti (?ngilizce)</a></div>
+          </div>
+        </li>
+        <li id="measure-aeq-pe-turkish" class="resource-entry">
+          <div><h3>AEQ-PE</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education</p></div>
+          <div>
+            <p>Beden eğitiminde başarı duyguları. Fierro-Suero, Almagro ve Sáenz-López’in ölçeğinin Türkçe uyarlaması.</p>
+            <p class="resource-evidence">2024’te yayımlandı. Geçerlik kanıtı Türkçe sürüme aittir.</p>
+            <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">Türkçe AEQ-PE için Ek 1’i aç</a>
+          </div>
+        </li>
+        <li id="measure-vsos-pe" class="resource-entry">
+          <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
+          <div>
+            <p>Beden eğitimi öğretmenlerinin derslerde etkinlik ve görevleri nasıl çeşitlendirdiğinin yapılandırılmış gözlemi.</p>
+            <p class="resource-evidence">Pilot sürüm geliştirme aşamasında. Geçerliği henüz gösterilmedi ve kullanıma açık değil.</p>
+
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about-section" aria-labelledby="h-now">
+    <div class="wrap section-layout">
+      <h2 id="h-now">Hakkımda</h2>
+      <div class="bio">
+        <p>Kırıkkale Üniversitesi Spor Bilimleri Fakültesi Beden Eğitimi ve Spor Öğretmenliği Bölümünde araştırma görevlisiyim.</p>
+        <p>Ağustos 2026 ile Nisan 2027 arasında Wyoming Üniversitesi Kinesiyoloji ve Sağlık Bölümünde misafir araştırmacı olarak Dr. Kelly L. Simonton ile çalışıyorum. Bu araştırma ziyaretini TÜBİTAK 2214-A Yurt Dışı Doktora Sırası Araştırma Bursu destekliyor.</p>
+        <p>Başarı duyguları, çeşitlilik desteği veya beden eğitimi ölçeklerinin başka dillere uyarlanmasıyla ilgilenen araştırmacılar ve beden eğitimi öğretmenleri benimle iletişime geçebilir.</p>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-name" lang="en">Mehmet Ceylan</div>
+  <div class="wrap footer-layout">
     <div>
-      <ul class="profiles" aria-label="Research profiles">
-        <li><a href="https://orcid.org/0000-0003-0291-4247"><svg class="orcid-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><text x="12" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fff">iD</text></svg>ORCID</a></li>
-        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
-        <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
-        <li><a href="https://osf.io/sbf98">OSF</a></li>
-        <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
-        <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
-      </ul>
-      <ul class="contact-list" aria-label="E-posta adresleri">
+      <h2>İletişim</h2>
+      <ul class="contact-list">
         <li><span>Kırıkkale</span><a href="mailto:mehmetceylan@kku.edu.tr">mehmetceylan@kku.edu.tr</a></li>
         <li><span>Wyoming</span><a href="mailto:mceylan@uwyo.edu">mceylan@uwyo.edu</a></li>
         <li><span>Kişisel</span><a href="mailto:mhmtcyln183@gmail.com">mhmtcyln183@gmail.com</a></li>
       </ul>
-      <p>Site metinleri CC BY 4.0 lisanslıdır. Son güncelleme: 8 Ekim 2026.</p>
     </div>
+    <div>
+      <h2>Akademik profiller</h2>
+      <ul class="profiles">
+          <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
+          <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/LWI-5396-2024">Web of Science</a></li>
+          <li><a href="https://osf.io/sbf98">OSF</a></li>
+          <li><a href="https://www.researchgate.net/profile/Mehmet-Ceylan-22">ResearchGate</a></li>
+          <li><a href="https://www.linkedin.com/in/mehmet-ceylan-6b338b272/">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="site-credit">Site metinlerinin lisansı <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
   </div>
 </footer>
 ```
-

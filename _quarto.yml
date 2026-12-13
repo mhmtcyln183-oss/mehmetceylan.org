@@ -8,9 +8,9 @@ project:
     - zh/index.qmd
     - publications/aeq-pe-elementary/index.qmd
   resources:
-    - assets/**
-    - CNAME
-    - robots.txt
+    - /assets/**
+    - /CNAME
+    - /robots.txt
 
 website:
   site-url: "https://mehmetceylan.org"
