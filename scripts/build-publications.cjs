@@ -81,40 +81,36 @@ const articles = [
 const langs = {
   en: { dir: '', code: 'en', locale: 'en_US', skip: 'Skip to main content', langNav: 'Site language', mainNav: 'Main navigation',
     nav: ['Home', 'Research', 'Publications', 'Resources', 'About'],
-    title: 'All publications', desc: 'Journal articles, a book chapter and a master’s thesis by Mehmet Ceylan, listed by year.',
+    title: 'All publications', desc: 'Journal articles and a book chapter by Mehmet Ceylan, listed by year.',
     intro: 'Journal articles are listed by year. Titles appear in their published language.',
-    articles: 'Journal articles', chapter: 'Book chapter', thesis: 'Master’s thesis',
+    articles: 'Journal articles', chapter: 'Book chapter',
     open: 'Open access', free: 'Free full text', closed: 'Subscription access', unknown: 'Full-text access not verified',
     full: 'Full text', doi: 'DOI', record: 'Journal record', osf: 'Data and materials on OSF', summary: 'Article summary (English)',
-    online: (y) => `Published online ${y}`, inBook: 'In', ed: 'Ed. Selim Asan', pages: 'pp.', book: 'Book DOI',
-    advisor: 'Advisor: Ünal Karlı', uni: 'Bolu Abant İzzet Baysal University' },
+    online: (y) => `Published online ${y}`, inBook: 'In', ed: 'Ed. Selim Asan', pages: 'pp.', book: 'Book DOI', },
   tr: { dir: 'tr', code: 'tr', locale: 'tr_TR', skip: 'Ana içeriğe geç', langNav: 'Site dili', mainNav: 'Ana menü',
     nav: ['Ana sayfa', 'Araştırma', 'Yayınlar', 'Kaynaklar', 'Hakkımda'],
-    title: 'Tüm yayınlar', desc: 'Mehmet Ceylan’ın yıllara göre dergi makaleleri, kitap bölümü ve yüksek lisans tezi.',
+    title: 'Tüm yayınlar', desc: 'Mehmet Ceylan’ın yıllara göre dergi makaleleri ve kitap bölümü.',
     intro: 'Dergi makaleleri yıllara göre sıralanmıştır. Başlıklar yayımlandıkları dilde verilmiştir.',
-    articles: 'Dergi makaleleri', chapter: 'Kitap bölümü', thesis: 'Yüksek lisans tezi',
+    articles: 'Dergi makaleleri', chapter: 'Kitap bölümü',
     open: 'Açık erişim', free: 'Ücretsiz tam metin', closed: 'Abonelikle erişim', unknown: 'Tam metin erişimi doğrulanamadı',
     full: 'Tam metin', doi: 'DOI', record: 'Dergi kaydı', osf: 'OSF’de veri ve materyaller', summary: 'Makale özeti (İngilizce)',
-    online: (y) => `Çevrim içi yayın: ${y}`, inBook: 'Kitap:', ed: 'Ed. Selim Asan', pages: 'ss.', book: 'Kitap DOI’si',
-    advisor: 'Danışman: Ünal Karlı', uni: 'Bolu Abant İzzet Baysal Üniversitesi' },
+    online: (y) => `Çevrim içi yayın: ${y}`, inBook: 'Kitap:', ed: 'Ed. Selim Asan', pages: 'ss.', book: 'Kitap DOI’si', },
   es: { dir: 'es', code: 'es', locale: 'es_ES', skip: 'Ir al contenido principal', langNav: 'Idioma del sitio', mainNav: 'Navegación principal',
     nav: ['Inicio', 'Investigación', 'Publicaciones', 'Recursos', 'Sobre mí'],
-    title: 'Todas las publicaciones', desc: 'Artículos de revista, capítulo de libro y tesis de maestría de Mehmet Ceylan, por año.',
+    title: 'Todas las publicaciones', desc: 'Artículos de revista y capítulo de libro de Mehmet Ceylan, por año.',
     intro: 'Los artículos se ordenan por año. Los títulos aparecen en el idioma en que se publicaron.',
-    articles: 'Artículos de revista', chapter: 'Capítulo de libro', thesis: 'Tesis de maestría',
+    articles: 'Artículos de revista', chapter: 'Capítulo de libro',
     open: 'Acceso abierto', free: 'Texto completo gratuito', closed: 'Acceso por suscripción', unknown: 'Acceso al texto completo sin verificar',
     full: 'Texto completo', doi: 'DOI', record: 'Ficha en la revista', osf: 'Datos y materiales en OSF', summary: 'Resumen del artículo (en inglés)',
-    online: (y) => `Publicado en línea en ${y}`, inBook: 'En', ed: 'Ed. Selim Asan', pages: 'pp.', book: 'DOI del libro',
-    advisor: 'Dirección: Ünal Karlı', uni: 'Universidad Bolu Abant İzzet Baysal' },
+    online: (y) => `Publicado en línea en ${y}`, inBook: 'En', ed: 'Ed. Selim Asan', pages: 'pp.', book: 'DOI del libro', },
   zh: { dir: 'zh', code: 'zh-Hans', locale: 'zh_CN', skip: '跳转到主要内容', langNav: '网站语言', mainNav: '主导航',
     nav: ['首页', '研究', '论文', '资源', '关于我'],
-    title: '全部论文', desc: 'Mehmet Ceylan 的期刊论文、图书章节和硕士学位论文，按年份排列。',
+    title: '全部论文', desc: 'Mehmet Ceylan 的期刊论文和图书章节，按年份排列。',
     intro: '期刊论文按年份排列，标题保留发表时使用的语言。',
-    articles: '期刊论文', chapter: '图书章节', thesis: '硕士学位论文',
+    articles: '期刊论文', chapter: '图书章节',
     open: '开放获取', free: '可免费阅读全文', closed: '订阅访问', unknown: '全文访问方式未能核实',
     full: '全文', doi: 'DOI', record: '期刊页面', osf: 'OSF 上的数据与材料', summary: '论文通俗摘要（英文）',
-    online: (y) => `${y} 年在线发表`, inBook: '收录于', ed: '主编：Selim Asan', pages: '页码', book: '图书 DOI',
-    advisor: '导师：Ünal Karlı', uni: '博卢阿班特·伊泽特·拜萨尔大学' },
+    online: (y) => `${y} 年在线发表`, inBook: '收录于', ed: '主编：Selim Asan', pages: '页码', book: '图书 DOI', },
 };
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -167,11 +163,6 @@ ${articles.filter((a) => a.year === y).map(record).join('\n')}
     venue: `${l.inBook} <span lang="tr">Spor Bilimlerinde Yenilikçi Yaklaşımlar ve Uygulamalar</span> (${l.ed}), ${l.pages} 123–142. BİDGE Yayınları, 2024. ISBN 978-625-372-388-0.`,
     links: [link('https://doi.org/10.70269/P5GXW81WUJ9Q', `${l.book}: 10.70269/P5GXW81WUJ9Q`)],
   });
-  const thesis = entry({
-    meta: MC, title: 'Denetim odağının beden eğitiminde oluşan başarı duygularına etkisi: Başarı güdüsü ve öğretmen desteğinin rolleri', tl: 'tr',
-    venue: `${l.uni}, 2023. ${l.advisor}.`, links: [],
-  }).replace('\n          <div class="actions"></div>', '');
-
   const titles = `${l.title} | Mehmet Ceylan`;
   const qmd = `---
 title: '${titles.replace(/'/g, "''")}'
@@ -215,12 +206,6 @@ ${groups}
       <h2 id="h-chapter">${l.chapter}</h2>
       <div class="section-list">
 ${chapter}
-      </div>
-    </section>
-    <section aria-labelledby="h-thesis">
-      <h2 id="h-thesis">${l.thesis}</h2>
-      <div class="section-list">
-${thesis}
       </div>
     </section>
   </div>

@@ -168,7 +168,7 @@ foreach ($check in $languageChecks) {
 foreach ($check in ($languageChecks | Where-Object { $_.List })) {
   $html = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $site $check.Path)
   $records = [regex]::Matches($html, 'class="secondary-publication publication-record"').Count
-  if ($records -ne 17) { $failures.Add("$($check.Path): expected 17 publication records; found $records.") }
+  if ($records -ne 16) { $failures.Add("$($check.Path): expected 16 publication records; found $records.") }
   if ($html.Contains('42gh5')) { $failures.Add("$($check.Path): links an unpublished OSF project.") }
 }
 

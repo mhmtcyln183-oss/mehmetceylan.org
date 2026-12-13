@@ -73,14 +73,14 @@ format:
         <li class="research-entry">
           <h3>Öğretimde çeşitlilik</h3>
           <div>
-            <p>Görevleri, ekipmanı ve grupları değiştirmenin motivasyon ve katılımla nasıl ilişkili olduğunu araştırıyorum. Ayrıca çeşitliliğin özerklik, yeterlik ve ilişkili olmanın yanında temel bir psikolojik ihtiyaç olarak işlev görüp görmediğini inceliyorum.</p>
-            <a href="#measure-vsos-pe" class="text-link">VSOS-PE gözlem aracı</a>
+            <p>Öğrencilerin beden eğitiminde algıladıkları çeşitlilik desteğinin zevk, motivasyon ve derse katılımla nasıl ilişkili olduğunu araştırıyorum.</p>
+            <a href="#measure-pvspes" class="text-link">PVSPES ölçeği</a>
           </div>
         </li>
         <li class="research-entry">
           <h3>Duyguları ve öğretimi ölçmek</h3>
           <div>
-            <p>Beden eğitimi için ölçekler uyarlıyor ve gözlem araçları geliştiriyorum. Yayımlanan ölçeklerden biri, 3. ve 4. sınıf öğrencilerinin derste ne hissettiklerini görsel destekle ifade etmelerine yardımcı oluyor.</p>
+            <p>Beden eğitimi için ölçekler uyarlıyorum. Yayımlanan ölçeklerden biri, 3. ve 4. sınıf öğrencilerinin derste ne hissettiklerini görsel destekle ifade etmelerine yardımcı oluyor.</p>
             <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES ölçeği</a>
           </div>
         </li>
@@ -174,10 +174,9 @@ format:
         <li id="measure-vsos-pe" class="resource-entry">
           <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
           <div>
-            <p>Beden eğitimi öğretmenlerinin derslerde etkinlik ve görevleri nasıl çeşitlendirdiğinin yapılandırılmış gözlemi.</p>
-            <p class="resource-status">Geliştirme aşamasında · Kullanıma açık değil</p>
-            <p class="resource-evidence">Pilot sürümün geçerliği henüz gösterilmedi.</p>
-
+            <p>Beden eğitiminde çeşitlilik desteğine yönelik bir gözlem aracı.</p>
+            <p class="resource-status">Yakında</p>
+            <p class="resource-evidence">Geliştirme aşamasında. Henüz kullanıma açık değil.</p>
           </div>
         </li>
       </ul>

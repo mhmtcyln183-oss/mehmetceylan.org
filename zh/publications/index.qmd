@@ -1,6 +1,6 @@
 ---
 title: '全部论文 | Mehmet Ceylan'
-description: 'Mehmet Ceylan 的期刊论文、图书章节和硕士学位论文，按年份排列。'
+description: 'Mehmet Ceylan 的期刊论文和图书章节，按年份排列。'
 lang: "zh-Hans"
 format:
   html:
@@ -152,16 +152,6 @@ format:
           <h3 lang="tr">Obezite ile Mücadelede Fiziksel Aktivite ve Beden Eğitiminin Rolü</h3>
           <p>收录于 <span lang="tr">Spor Bilimlerinde Yenilikçi Yaklaşımlar ve Uygulamalar</span> (主编：Selim Asan), 页码 123–142. BİDGE Yayınları, 2024. ISBN 978-625-372-388-0.</p>
           <div class="actions"><a href="https://doi.org/10.70269/P5GXW81WUJ9Q">图书 DOI: 10.70269/P5GXW81WUJ9Q</a></div>
-        </article>
-      </div>
-    </section>
-    <section aria-labelledby="h-thesis">
-      <h2 id="h-thesis">硕士学位论文</h2>
-      <div class="section-list">
-        <article class="secondary-publication publication-record">
-          <p class="publication-meta">Mehmet Ceylan</p>
-          <h3 lang="tr">Denetim odağının beden eğitiminde oluşan başarı duygularına etkisi: Başarı güdüsü ve öğretmen desteğinin rolleri</h3>
-          <p>博卢阿班特·伊泽特·拜萨尔大学, 2023. 导师：Ünal Karlı.</p>
         </article>
       </div>
     </section>

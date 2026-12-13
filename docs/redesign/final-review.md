@@ -45,3 +45,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/check-site.ps1
 ```
 
 Chrome yolu `C:\Program Files\Google\Chrome\Application\chrome.exe`. Node, Playwright, Python ve Git, `C:\Users\Mehmet Ceylan\.cache\codex-runtimes\codex-primary-runtime\dependencies` altında. Bu oturumda Quarto önbelleği komut süresince yerel inceleme klasörüne yönlendirildi. Git kimliği tanımlı olmadığından yerel commit için `Codex <codex@localhost>` kullanıldı.
+
+## V1 geri dönüş kaydı
+
+- Kaynak dalı `main`: `173c476b9546020e3fe38e0fc983a21048248b0c`.
+- Canlı GitHub Pages dalı `gh-pages`: `10b88ef9bef4983356812d4d3a3e6a6f631a62c1`. [Başarılı V1 dağıtımı](https://api.github.com/repos/mhmtcyln183-oss/mehmetceylan.org/deployments/6946721430/statuses).

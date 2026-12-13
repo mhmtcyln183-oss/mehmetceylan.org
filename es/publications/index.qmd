@@ -1,6 +1,6 @@
 ---
 title: 'Todas las publicaciones | Mehmet Ceylan'
-description: 'Artículos de revista, capítulo de libro y tesis de maestría de Mehmet Ceylan, por año.'
+description: 'Artículos de revista y capítulo de libro de Mehmet Ceylan, por año.'
 lang: "es"
 format:
   html:
@@ -152,16 +152,6 @@ format:
           <h3 lang="tr">Obezite ile Mücadelede Fiziksel Aktivite ve Beden Eğitiminin Rolü</h3>
           <p>En <span lang="tr">Spor Bilimlerinde Yenilikçi Yaklaşımlar ve Uygulamalar</span> (Ed. Selim Asan), pp. 123–142. BİDGE Yayınları, 2024. ISBN 978-625-372-388-0.</p>
           <div class="actions"><a href="https://doi.org/10.70269/P5GXW81WUJ9Q">DOI del libro: 10.70269/P5GXW81WUJ9Q</a></div>
-        </article>
-      </div>
-    </section>
-    <section aria-labelledby="h-thesis">
-      <h2 id="h-thesis">Tesis de maestría</h2>
-      <div class="section-list">
-        <article class="secondary-publication publication-record">
-          <p class="publication-meta">Mehmet Ceylan</p>
-          <h3 lang="tr">Denetim odağının beden eğitiminde oluşan başarı duygularına etkisi: Başarı güdüsü ve öğretmen desteğinin rolleri</h3>
-          <p>Universidad Bolu Abant İzzet Baysal, 2023. Dirección: Ünal Karlı.</p>
         </article>
       </div>
     </section>

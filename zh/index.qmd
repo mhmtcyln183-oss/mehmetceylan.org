@@ -73,14 +73,14 @@ format:
         <li class="research-entry">
           <h3>教学中的多样性</h3>
           <div>
-            <p>我研究变换任务、器材和分组方式与学生的动机和课堂参与有何关系，也探讨多样性是否与自主、胜任和关系需要一样，属于基本心理需要。</p>
-            <a href="#measure-vsos-pe" class="text-link">VSOS-PE 观察工具</a>
+            <p>我研究学生在体育课中感知到的多样性支持与其愉悦、动机和课堂参与有何关系。</p>
+            <a href="#measure-pvspes" class="text-link">PVSPES 量表</a>
           </div>
         </li>
         <li class="research-entry">
           <h3>测量情绪和教学行为</h3>
           <div>
-            <p>我为体育教育改编问卷并开发观察工具。其中一份已发表的问卷使用图示，帮助小学三、四年级学生表达自己在体育课上的感受。</p>
+            <p>我为体育教育改编问卷。其中一份已发表的问卷使用图示，帮助小学三、四年级学生表达自己在体育课上的感受。</p>
             <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES 问卷</a>
           </div>
         </li>
@@ -174,10 +174,9 @@ format:
         <li id="measure-vsos-pe" class="resource-entry">
           <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
           <div>
-            <p>用结构化观察记录教师如何在体育课上变换活动和任务。</p>
-            <p class="resource-status">开发中 · 暂未开放使用</p>
-            <p class="resource-evidence">试行版本尚未完成效度验证。</p>
-
+            <p>一种关于体育课多样性支持的观察工具。</p>
+            <p class="resource-status">即将推出</p>
+            <p class="resource-evidence">开发中，暂未开放使用。</p>
           </div>
         </li>
       </ul>

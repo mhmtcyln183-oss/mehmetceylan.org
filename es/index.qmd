@@ -73,14 +73,14 @@ format:
         <li class="research-entry">
           <h3>Variedad en la enseñanza</h3>
           <div>
-            <p>Estudio cómo se relacionan los cambios de tareas, materiales y agrupamientos con la motivación y la participación. También investigo si la variedad funciona como una necesidad psicológica básica, junto con la autonomía, la competencia y la vinculación.</p>
-            <a href="#measure-vsos-pe" class="text-link">Herramienta de observación VSOS-PE</a>
+            <p>Estudio cómo el apoyo a la variedad que percibe el alumnado en educación física se relaciona con su disfrute, su motivación y su participación.</p>
+            <a href="#measure-pvspes" class="text-link">Escala PVSPES</a>
           </div>
         </li>
         <li class="research-entry">
           <h3>Medir las emociones y la enseñanza</h3>
           <div>
-            <p>Adapto cuestionarios de educación física y desarrollo herramientas de observación. Uno de los cuestionarios publicados utiliza apoyos visuales para que el alumnado de 3.º y 4.º de primaria pueda expresar cómo se siente en clase.</p>
+            <p>Adapto cuestionarios de educación física. Uno de los cuestionarios publicados utiliza apoyos visuales para que el alumnado de 3.º y 4.º de primaria pueda expresar cómo se siente en clase.</p>
             <a href="#measure-aeq-pe-es" class="text-link">Cuestionario AEQ-PE-ES</a>
           </div>
         </li>
@@ -174,10 +174,9 @@ format:
         <li id="measure-vsos-pe" class="resource-entry">
           <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
           <div>
-            <p>Observación estructurada de cómo el profesorado varía las actividades y las tareas en educación física.</p>
-            <p class="resource-status">En desarrollo · Aún no disponible</p>
-            <p class="resource-evidence">La versión piloto está pendiente de validación.</p>
-
+            <p>Una herramienta de observación sobre el apoyo a la variedad en educación física.</p>
+            <p class="resource-status">Próximamente</p>
+            <p class="resource-evidence">En desarrollo. Todavía no está disponible para su uso.</p>
           </div>
         </li>
       </ul>

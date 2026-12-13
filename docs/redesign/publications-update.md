@@ -2,6 +2,31 @@
 
 Canlı siteye yayın yapılmadı. Git bu oturumun PATH'inde bulunmadığından commit de yapılmadı.
 
+## Kapsam güncellemesi: yalnız yayımlanmış çalışmalar
+
+Aşağıdaki sonraki bölümlerde bununla çelişen ifadeler (yüksek lisans tezi, araştırma metinlerinin değişmediği, 17 kayıt) ilk tura aittir.
+
+- Yüksek lisans tezi dört dilin “Tüm yayınlar” sayfasından çıkarıldı. Sayfada 15 makale ve 1 kitap bölümü var.
+- Ana sayfadaki araştırma metinlerinden temel psikolojik ihtiyaç sorusu ve “gözlem araçları geliştiriyorum” ifadesi çıkarıldı. Çeşitlilik paragrafı 2025 *Education and Science* makalesiyle sınırlandı ve PVSPES'e bağlandı.
+- VSOS-PE: “Coming soon” (Yakında / Próximamente / 即将推出), geliştirme aşamasında ve henüz kullanıma açık değil. Yöntem, kodlama ve pilot ayrıntısı verilmedi.
+- Tasarım değişmedi. `quarto render` ve `check-site.ps1` başarılı. Canlıya yayınlanmadı.
+
+## Yayın öncesi son kontrol
+
+Yüksek lisans tezi şimdilik eklenmeyecek (yazar kararı). Unvan, bölüm, ziyaret dönemi, TÜBİTAK desteği, e-posta ve profil bağlantıları dört dilde tutarlı. Unvan, bölüm ve ziyaret dönemi ORCID kaydıyla eşleşiyor.
+
+Açık hususlar:
+
+1. `mceylan@uwyo.edu` adresinin yazımı ve kişisel Gmail adresinin sitede kalması yazar teyidi bekliyor.
+2. ResearchGate ve LinkedIn otomatik isteği engelledi; Web of Science yalnız HTTP 200 verdi. Üçü tarayıcıda elle açılmalı.
+3. TÜBİTAK 2214-A desteği ve danışman bilgisi proje hafızasıyla uyumlu; resmî belgeyle karşılaştırılmadı.
+4. Ziyaret Nisan 2027'de bitince dört dildeki metinler ve JSON-LD `affiliation` güncellenmeli.
+5. PVSPES makalesindeki lise örneklemi (457 / 257 + 180) ve öz–Tablo 2 tutarsızlıkları.
+6. UHBAB 2022 tam metin erişimi doğrulanamadı.
+7. Türkçe AEQ-PE için makale CC BY 4.0, dergi politikası CC BY-NC 4.0 diyor.
+8. Yeni yayın açıklamaları ile ES/ZH metinleri yazar onayı bekliyor.
+9. Commit yapılmadı (Git PATH'te değil); canlı yayın adımı ayrıca yapılacak.
+
 ## Yapılanlar
 
 - **Ana sayfa (EN, TR, ES, ZH):** Seçilmiş yayınlar beş çalışmaya çıktı: IJATE 2026, *Learning and Motivation* 2026, *Education and Science* 2025, IJPAH 2025, JSSR 2024. “Tüm yayınlar” bağlantısı eklendi.

@@ -73,14 +73,14 @@ format:
         <li class="research-entry">
           <h3>Variety in teaching</h3>
           <div>
-            <p>I ask how changing tasks, equipment and groupings relates to motivation and participation. I also study whether variety functions as a basic psychological need alongside autonomy, competence and relatedness.</p>
-            <a href="#measure-vsos-pe" class="text-link">VSOS-PE observation tool</a>
+            <p>I study how the variety support students perceive in physical education relates to their enjoyment, motivation and participation.</p>
+            <a href="#measure-pvspes" class="text-link">PVSPES scale</a>
           </div>
         </li>
         <li class="research-entry">
           <h3>Measuring emotions and teaching</h3>
           <div>
-            <p>I adapt questionnaires for physical education and develop observation tools. One published questionnaire uses visual support to help children in grades 3 and 4 report how they feel in class.</p>
+            <p>I adapt questionnaires for physical education. One published questionnaire uses visual support to help children in grades 3 and 4 report how they feel in class.</p>
             <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES questionnaire</a>
           </div>
         </li>
@@ -174,10 +174,9 @@ format:
         <li id="measure-vsos-pe" class="resource-entry">
           <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
           <div>
-            <p>Structured observation of how teachers vary activities and tasks during PE lessons.</p>
-            <p class="resource-status">In development · Unavailable for use</p>
-            <p class="resource-evidence">The pilot version has yet to be validated.</p>
-
+            <p>An observation tool on variety support in physical education.</p>
+            <p class="resource-status">Coming soon</p>
+            <p class="resource-evidence">In development. Not yet available for use.</p>
           </div>
         </li>
       </ul>
