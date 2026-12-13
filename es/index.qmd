@@ -40,13 +40,22 @@ format:
         <li>Investigador asistente, Universidad de Kırıkkale</li>
         <li>Investigador visitante, Universidad de Wyoming, 2026–2027</li>
       </ul>
+      <ul class="hero-profiles" aria-label="Perfiles académicos">
+        <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
+        <li><a href="https://osf.io/sbf98">OSF</a></li>
+        <li><a href="mailto:mehmetceylan@kku.edu.tr">Correo</a></li>
+      </ul>
       <div class="hero-links">
         <a href="#research" class="text-link">Investigación</a>
         <a href="#featured" class="text-link">Publicaciones</a>
       </div>
     </div>
     <div class="portrait-field">
-      <img src="../assets/img/mehmet-ceylan.webp" width="224" height="280" alt="Retrato de Mehmet Ceylan">
+      <img src="../assets/img/mehmet-ceylan.webp"
+        srcset="../assets/img/mehmet-ceylan-320.webp 320w, ../assets/img/mehmet-ceylan.webp 640w, ../assets/img/mehmet-ceylan-960.webp 960w"
+        sizes="(max-width: 36rem) clamp(6rem, 31vw, 8.5rem), (max-width: 58rem) 14rem, 20rem"
+        width="224" height="280" alt="Retrato de Mehmet Ceylan">
     </div>
   </section>
 
@@ -87,11 +96,11 @@ format:
           <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
           <h3><a href="../publications/aeq-pe-elementary/" lang="en">The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</a></h3>
           <p>Adaptamos un cuestionario breve con apoyos visuales sobre disfrute, ansiedad y aburrimiento en educación física. Lo probamos con 772 escolares de 3.º y 4.º de primaria.</p>
-          <div class="actions">
-            <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a>
-            <a href="https://doi.org/10.21449/ijate.1730488">Artículo en la revista (DOI)</a>
-            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">Cómo citar (en inglés)</a>
-            <a href="https://osf.io/85q9w/">Datos y materiales en OSF</a>
+          <div class="actions actions--featured">
+            <a class="action-main" href="https://doi.org/10.21449/ijate.1730488">Artículo en la revista (DOI)</a>
+            <a class="action-alt" href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a>
+            <a class="action-quiet" href="../publications/aeq-pe-elementary/#cite" hreflang="en">Cómo citar (en inglés)</a>
+            <a class="action-quiet" href="https://osf.io/85q9w/">Datos y materiales en OSF</a>
           </div>
         </article>
         <article class="secondary-publication">
@@ -115,7 +124,10 @@ format:
             <p>Disfrute, ansiedad y aburrimiento en educación física, con apoyos visuales para 3.º y 4.º de primaria.</p>
             <p class="resource-status">Versión en turco · Estudio de validación publicado en 2026</p>
             <p class="resource-evidence">El estudio de validación incluyó a 772 escolares de esos dos cursos.</p>
-            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Abrir el apéndice 1 del AEQ-PE-ES</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a></div>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Abrir el apéndice 1 del AEQ-PE-ES</a>
+            <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a>
           </div>
         </li>
         <li id="measure-aeq-pe-turkish" class="resource-entry">
@@ -124,7 +136,9 @@ format:
             <p>Emociones de logro en educación física. Adaptación al turco del cuestionario de Fierro-Suero, Almagro y Sáenz-López.</p>
             <p class="resource-status">Adaptación al turco · Estudio de validación publicado en 2024</p>
             <p class="resource-evidence">La evidencia de validez corresponde a la versión en turco.</p>
-            <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">Abrir el apéndice 1 del AEQ-PE en turco</a>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17">Abrir el apéndice 1 del AEQ-PE en turco</a>
           </div>
         </li>
         <li id="measure-vsos-pe" class="resource-entry">

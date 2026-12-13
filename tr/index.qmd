@@ -40,13 +40,22 @@ format:
         <li>Araştırma Görevlisi, Kırıkkale Üniversitesi</li>
         <li>Misafir Araştırmacı, Wyoming Üniversitesi, 2026–2027</li>
       </ul>
+      <ul class="hero-profiles" aria-label="Akademik profiller">
+        <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
+        <li><a href="https://osf.io/sbf98">OSF</a></li>
+        <li><a href="mailto:mehmetceylan@kku.edu.tr">E-posta</a></li>
+      </ul>
       <div class="hero-links">
         <a href="#research" class="text-link">Araştırma</a>
         <a href="#featured" class="text-link">Yayınlar</a>
       </div>
     </div>
     <div class="portrait-field">
-      <img src="../assets/img/mehmet-ceylan.webp" width="224" height="280" alt="Mehmet Ceylan’ın portresi">
+      <img src="../assets/img/mehmet-ceylan.webp"
+        srcset="../assets/img/mehmet-ceylan-320.webp 320w, ../assets/img/mehmet-ceylan.webp 640w, ../assets/img/mehmet-ceylan-960.webp 960w"
+        sizes="(max-width: 36rem) clamp(6rem, 31vw, 8.5rem), (max-width: 58rem) 14rem, 20rem"
+        width="224" height="280" alt="Mehmet Ceylan’ın portresi">
     </div>
   </section>
 
@@ -87,11 +96,11 @@ format:
           <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
           <h3><a href="../publications/aeq-pe-elementary/" lang="en">The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</a></h3>
           <p>İlkokul 3. ve 4. sınıf beden eğitimi derslerinde keyif, kaygı ve sıkılmayı ölçen kısa, görsel destekli bir ölçeği uyarladık ve 772 çocukla sınadık.</p>
-          <div class="actions">
-            <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a>
-            <a href="https://doi.org/10.21449/ijate.1730488">Dergi makalesi (DOI)</a>
-            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">Atıf bilgisi (İngilizce)</a>
-            <a href="https://osf.io/85q9w/">OSF’de veri ve materyaller</a>
+          <div class="actions actions--featured">
+            <a class="action-main" href="https://doi.org/10.21449/ijate.1730488">Dergi makalesi (DOI)</a>
+            <a class="action-alt" href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a>
+            <a class="action-quiet" href="../publications/aeq-pe-elementary/#cite" hreflang="en">Atıf bilgisi (İngilizce)</a>
+            <a class="action-quiet" href="https://osf.io/85q9w/">OSF’de veri ve materyaller</a>
           </div>
         </article>
         <article class="secondary-publication">
@@ -115,7 +124,10 @@ format:
             <p>Beden eğitiminde keyif, kaygı ve sıkılma. 3. ve 4. sınıflar için görsel destekli.</p>
             <p class="resource-status">Türkçe sürüm · Geçerlik çalışması 2026’da yayımlandı</p>
             <p class="resource-evidence">Geçerlik çalışmasına 3. ve 4. sınıftan 772 çocuk katıldı.</p>
-            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">AEQ-PE-ES için Ek 1’i aç</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a></div>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">AEQ-PE-ES için Ek 1’i aç</a>
+            <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a>
           </div>
         </li>
         <li id="measure-aeq-pe-turkish" class="resource-entry">
@@ -124,7 +136,9 @@ format:
             <p>Beden eğitiminde başarı duyguları. Fierro-Suero, Almagro ve Sáenz-López’in ölçeğinin Türkçe uyarlaması.</p>
             <p class="resource-status">Türkçe uyarlama · Geçerlik çalışması 2024’te yayımlandı</p>
             <p class="resource-evidence">Geçerlik kanıtı Türkçe sürüme aittir.</p>
-            <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">Türkçe AEQ-PE için Ek 1’i aç</a>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17">Türkçe AEQ-PE için Ek 1’i aç</a>
           </div>
         </li>
         <li id="measure-vsos-pe" class="resource-entry">

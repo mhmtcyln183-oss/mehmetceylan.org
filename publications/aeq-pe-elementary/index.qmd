@@ -48,9 +48,9 @@ format:
         </dl>
         <div class="btns">
           <a class="btn btn--primary" href="https://doi.org/10.21449/ijate.1730488">Read the article</a>
-          <a class="btn" href="#cite">Cite this paper</a>
-          <a class="btn" href="#data">Data and materials</a>
           <a class="btn" href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Questionnaire in Appendix 1</a>
+          <a class="btn btn--quiet" href="#cite">Cite this paper</a>
+          <a class="btn btn--quiet" href="#data">Data and materials</a>
         </div>
       </section>
 

@@ -40,13 +40,22 @@ format:
         <li>克勒克卡莱大学研究助理</li>
         <li>怀俄明大学访问学者，2026–2027 年</li>
       </ul>
+      <ul class="hero-profiles" aria-label="学术主页">
+        <li><a href="https://orcid.org/0000-0003-0291-4247">ORCID</a></li>
+        <li><a href="https://scholar.google.com/citations?user=qriFNJEAAAAJ">Google Scholar</a></li>
+        <li><a href="https://osf.io/sbf98">OSF</a></li>
+        <li><a href="mailto:mehmetceylan@kku.edu.tr">邮件</a></li>
+      </ul>
       <div class="hero-links">
         <a href="#research" class="text-link">研究</a>
         <a href="#featured" class="text-link">论文</a>
       </div>
     </div>
     <div class="portrait-field">
-      <img src="../assets/img/mehmet-ceylan.webp" width="224" height="280" alt="Mehmet Ceylan 的肖像">
+      <img src="../assets/img/mehmet-ceylan.webp"
+        srcset="../assets/img/mehmet-ceylan-320.webp 320w, ../assets/img/mehmet-ceylan.webp 640w, ../assets/img/mehmet-ceylan-960.webp 960w"
+        sizes="(max-width: 36rem) clamp(6rem, 31vw, 8.5rem), (max-width: 58rem) 14rem, 20rem"
+        width="224" height="280" alt="Mehmet Ceylan 的肖像">
     </div>
   </section>
 
@@ -87,11 +96,11 @@ format:
           <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
           <h3><a href="../publications/aeq-pe-elementary/" lang="en">The adaptation and validation of the Achievement Emotions Questionnaire for Physical Education-Elementary School</a></h3>
           <p>我们改编了一份带图示的简短问卷，用于了解小学生在体育课上的愉悦、焦虑和厌倦，并在 772 名三、四年级学生中进行了检验。</p>
-          <div class="actions">
-            <a href="../publications/aeq-pe-elementary/" hreflang="en">论文通俗摘要（英文）</a>
-            <a href="https://doi.org/10.21449/ijate.1730488">期刊论文（DOI）</a>
-            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">引用格式（英文）</a>
-            <a href="https://osf.io/85q9w/">OSF 上的数据与材料</a>
+          <div class="actions actions--featured">
+            <a class="action-main" href="https://doi.org/10.21449/ijate.1730488">期刊论文（DOI）</a>
+            <a class="action-alt" href="../publications/aeq-pe-elementary/" hreflang="en">论文通俗摘要（英文）</a>
+            <a class="action-quiet" href="../publications/aeq-pe-elementary/#cite" hreflang="en">引用格式（英文）</a>
+            <a class="action-quiet" href="https://osf.io/85q9w/">OSF 上的数据与材料</a>
           </div>
         </article>
         <article class="secondary-publication">
@@ -115,7 +124,10 @@ format:
             <p>测量体育课上的愉悦、焦虑和厌倦，配有适合小学三、四年级学生的图示。</p>
             <p class="resource-status">土耳其语版 · 效度研究发表于 2026 年</p>
             <p class="resource-evidence">效度研究纳入了 772 名三、四年级学生。</p>
-            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">打开 AEQ-PE-ES 的附录 1</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">论文通俗摘要（英文）</a></div>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">打开 AEQ-PE-ES 的附录 1</a>
+            <a href="../publications/aeq-pe-elementary/" hreflang="en">论文通俗摘要（英文）</a>
           </div>
         </li>
         <li id="measure-aeq-pe-turkish" class="resource-entry">
@@ -124,7 +136,9 @@ format:
             <p>测量体育课中的成就情绪，由 Fierro-Suero、Almagro 和 Sáenz-López 的问卷改编为土耳其语。</p>
             <p class="resource-status">土耳其语改编版 · 效度研究发表于 2024 年</p>
             <p class="resource-evidence">效度证据适用于土耳其语版本。</p>
-            <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">打开土耳其语版 AEQ-PE 的附录 1</a>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17">打开土耳其语版 AEQ-PE 的附录 1</a>
           </div>
         </li>
         <li id="measure-vsos-pe" class="resource-entry">
