@@ -159,7 +159,18 @@ img { display: block; height: auto; max-width: 100%; }
 .secondary-publication h3 { max-width: 48ch; margin-block: .35rem .4rem; font-size: clamp(1.25rem, 1.8vw, 1.45rem); }
 .secondary-publication > p:not(.publication-meta) { color: var(--muted); font-size: .96rem; }
 .secondary-publication .actions { grid-column: 2; grid-row: 1 / span 3; }
-.publication-profile { margin-top: .6rem; }
+.publication-profile { display: flex; flex-wrap: wrap; column-gap: 1.5rem; margin-top: .6rem; }
+.access { color: var(--muted); font-size: .86rem; }
+
+/* All publications: the compact record, with its links underneath */
+.publications-page h1 { font-size: clamp(2.2rem, 4vw, 3.1rem); letter-spacing: -.02em; }
+.publications-page .page-intro { max-width: 62ch; margin-top: .6rem; color: var(--muted); }
+.publications-page section > h2 { margin-top: 2.75rem; font-size: clamp(1.6rem, 2.4vw, 2.1rem); }
+.publications-page .year { margin-top: 1.75rem; padding-bottom: .4rem; border-bottom: 2px solid var(--navy); }
+.publication-record { grid-template-columns: minmax(0, 1fr); overflow-wrap: anywhere; }
+.publication-record h3 { max-width: 62ch; }
+.publication-record .actions { grid-column: 1; grid-row: auto; column-gap: 1.25rem; margin-top: .25rem; }
+.publication-record .publication-alt { margin-bottom: .35rem; }
 
 /* Resources: a catalogue with status and download in their own columns */
 .resource-entry {

@@ -104,12 +104,30 @@ format:
           </div>
         </article>
         <article class="secondary-publication">
+          <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Learning and Motivation</span>, 95, 2026</p>
+          <h3 lang="en">The effect of locus of control on achievement emotions in physical education: The role of achievement motive</h3>
+          <p>We examined how internal and external locus of control relate to achievement emotions in PE, and the role of achievement motive.</p>
+          <div class="actions"><span class="access">Subscription access</span><a href="https://doi.org/10.1016/j.lmot.2026.102300">Journal article (DOI)</a><a href="https://osf.io/jq6aw/">Data and materials on OSF</a></div>
+        </article>
+        <article class="secondary-publication">
+          <p class="publication-meta">M. Ceylan, N. G. Çini, B. Akay, S. H. Yılmaz, N. Eather · <span lang="en">Education and Science</span>, 50(223), 2025</p>
+          <h3 lang="en">The effect of variety-support in physical education on participation: the serial mediation role of enjoyment and motivation</h3>
+          <p>We adapted the PVSPES into Turkish and examined how perceived variety support relates to participation through enjoyment and motivation.</p>
+          <div class="actions"><span class="access">Open access</span><a href="https://doi.org/10.15390/ES.2025.2575">Journal article (DOI)</a></div>
+        </article>
+        <article class="secondary-publication">
+          <p class="publication-meta">M. Ceylan, K. L. Simonton · <span lang="en">International Journal of Physical Activity and Health</span>, 4(1), 2025</p>
+          <h3 lang="en">Students’ Perceived Value and Emotions in Turkish Physical Education: Testing Moderation by Gender and Sports Involvement</h3>
+          <p>We tested whether gender and sports involvement moderate the relation between perceived value and emotions in Turkish PE.</p>
+          <div class="actions"><span class="access">Open access</span><a href="https://doi.org/10.18122/ijpah.4.1.2.boisestate">Journal article (DOI)</a></div>
+        </article>
+        <article class="secondary-publication">
           <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Journal of Sport Sciences Research</span>, 9(2), 2024</p>
           <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education <span class="nowrap">(AEQ-PE)</span> to the Turkish language</h3>
           <p>We adapted a questionnaire on achievement emotions in physical education into Turkish.</p>
-          <div class="actions"><a href="https://doi.org/10.25307/jssr.1416025">Read the Turkish adaptation article</a></div>
+          <div class="actions"><span class="access">Open access</span><a href="https://doi.org/10.25307/jssr.1416025">Read the Turkish adaptation article</a></div>
         </article>
-        <p class="publication-profile"><a class="text-link" href="https://orcid.org/0000-0003-0291-4247">Publication list on ORCID</a></p>
+        <p class="publication-profile"><a class="text-link" href="publications/">All publications</a><a class="text-link" href="https://orcid.org/0000-0003-0291-4247">Publication list on ORCID</a></p>
       </div>
     </div>
   </section>
@@ -139,6 +157,18 @@ format:
           </div>
           <div class="resource-actions">
             <a class="download" href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17">Open Appendix 1 for the Turkish AEQ-PE</a>
+          </div>
+        </li>
+        <li id="measure-pvspes" class="resource-entry">
+          <div><h3>PVSPES</h3><p class="resource-name" lang="en">Perceived Variety-Support in Physical Education Scale</p></div>
+          <div>
+            <p>Perceived variety support in PE. Turkish adaptation of the scale developed by Eather and colleagues.</p>
+            <p class="resource-status">Turkish adaptation · Validation study published in 2025</p>
+            <p class="resource-evidence">The article reports 561 middle school and 457 high school students. Table 2 supports strict measurement invariance across gender and partial scalar invariance across school levels.</p>
+          </div>
+          <div class="resource-actions">
+            <a class="download" href="https://educationandscience.ted.org.tr/article/download/2575/3359#page=19">Open the Turkish scale (Appendix 1)</a>
+            <a href="https://doi.org/10.15390/ES.2025.2575">Journal article (DOI)</a>
           </div>
         </li>
         <li id="measure-vsos-pe" class="resource-entry">

@@ -7,6 +7,10 @@ project:
     - es/index.qmd
     - zh/index.qmd
     - publications/aeq-pe-elementary/index.qmd
+    - publications/index.qmd
+    - tr/publications/index.qmd
+    - es/publications/index.qmd
+    - zh/publications/index.qmd
   resources:
     - /assets/**
     - /CNAME

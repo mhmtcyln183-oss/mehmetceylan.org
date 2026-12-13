@@ -31,8 +31,8 @@ function Get-RenderedTextEncodingErrors([string]$Html) {
   }
 }
 
-if ($htmlFiles.Count -ne 5) {
-  $failures.Add("Expected 5 rendered HTML pages; found $($htmlFiles.Count).")
+if ($htmlFiles.Count -ne 9) {
+  $failures.Add("Expected 9 rendered HTML pages; found $($htmlFiles.Count).")
 }
 
 foreach ($file in $htmlFiles) {
@@ -102,7 +102,11 @@ $languageChecks = @(
   @{ Path = 'tr\index.html'; Route = '/tr/'; Lang = 'tr'; Nav = 'Ana menü'; Home = $true },
   @{ Path = 'es\index.html'; Route = '/es/'; Lang = 'es'; Nav = 'Navegación principal'; Home = $true },
   @{ Path = 'zh\index.html'; Route = '/zh/'; Lang = 'zh-Hans'; Nav = '主导航'; Home = $true },
-  @{ Path = 'publications\aeq-pe-elementary\index.html'; Route = '/publications/aeq-pe-elementary/'; Lang = 'en'; Nav = 'Main navigation'; Home = $false }
+  @{ Path = 'publications\aeq-pe-elementary\index.html'; Route = '/publications/aeq-pe-elementary/'; Lang = 'en'; Nav = 'Main navigation'; Home = $false },
+  @{ Path = 'publications\index.html'; Route = '/publications/'; Lang = 'en'; Nav = 'Main navigation'; Home = $false; List = $true },
+  @{ Path = 'tr\publications\index.html'; Route = '/tr/publications/'; Lang = 'tr'; Nav = 'Ana menü'; Home = $false; List = $true },
+  @{ Path = 'es\publications\index.html'; Route = '/es/publications/'; Lang = 'es'; Nav = 'Navegación principal'; Home = $false; List = $true },
+  @{ Path = 'zh\publications\index.html'; Route = '/zh/publications/'; Lang = 'zh-Hans'; Nav = '主导航'; Home = $false; List = $true }
 )
 $alternateRoutes = @{ 'en' = '/'; 'tr' = '/tr/'; 'es' = '/es/'; 'zh-Hans' = '/zh/'; 'x-default' = '/' }
 
@@ -136,7 +140,7 @@ foreach ($check in $languageChecks) {
     $failures.Add("$($check.Path): missing local Open Graph image.")
   }
   $alternateCount = [regex]::Matches($html, 'rel="alternate"\s+hreflang=').Count
-  $expectedAlternates = if ($check.Home) { $alternateRoutes.Count } else { 0 }
+  $expectedAlternates = if ($check.Home -or $check.List) { $alternateRoutes.Count } else { 0 }
   if ($alternateCount -ne $expectedAlternates) {
     $failures.Add("$($check.Path): expected $expectedAlternates hreflang alternates; found $alternateCount.")
   }
@@ -153,12 +157,19 @@ foreach ($check in $languageChecks) {
         $failures.Add("$($check.Path): missing section or navigation link for $section.")
       }
     }
-    foreach ($identifier in '10.21449/ijate.1730488','10.25307/jssr.1416025','5005173#page=15','3644916#page=17','https://osf.io/85q9w/','https://creativecommons.org/licenses/by/4.0/') {
+    foreach ($identifier in '10.21449/ijate.1730488','10.25307/jssr.1416025','10.1016/j.lmot.2026.102300','10.15390/ES.2025.2575','10.18122/ijpah.4.1.2.boisestate','href="publications/"','5005173#page=15','3644916#page=17','https://osf.io/85q9w/','https://creativecommons.org/licenses/by/4.0/') {
       if (!$html.Contains($identifier)) {
         $failures.Add("$($check.Path): missing publication or license reference $identifier.")
       }
     }
   }
+}
+
+foreach ($check in ($languageChecks | Where-Object { $_.List })) {
+  $html = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $site $check.Path)
+  $records = [regex]::Matches($html, 'class="secondary-publication publication-record"').Count
+  if ($records -ne 17) { $failures.Add("$($check.Path): expected 17 publication records; found $records.") }
+  if ($html.Contains('42gh5')) { $failures.Add("$($check.Path): links an unpublished OSF project.") }
 }
 
 $publication = Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $site 'publications\aeq-pe-elementary\index.html')
