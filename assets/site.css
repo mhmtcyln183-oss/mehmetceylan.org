@@ -96,13 +96,6 @@ img { display: block; height: auto; max-width: 100%; }
 .affiliations li + li { margin-top: .3rem; }
 .hero-links { margin-top: 1.05rem; }
 .hero-links a { font-size: .98rem; }
-.portrait-field {
-  position: relative;
-  width: 100%;
-  background: var(--blue-wash);
-  padding: 1.35rem 1.35rem 1.35rem 0;
-  border-bottom: 4px solid var(--navy);
-}
 .portrait-field img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 38%; }
 
 /* Homepage sections */
@@ -133,10 +126,11 @@ img { display: block; height: auto; max-width: 100%; }
 .publication-section a:focus-visible { outline-color: #ffd0ac; }
 .publication-section .publication-meta { color: var(--navy-soft); font-size: .92rem; }
 .publication-section h3 { margin-block: .55rem .8rem; }
-.featured-publication h3 { max-width: 28ch; font-size: clamp(1.9rem, 4vw, 3.35rem); }
+.featured-publication h3 { max-width: 36ch; font-size: clamp(1.7rem, 3vw, 2.35rem); }
 .featured-publication h3 a { text-decoration-thickness: 1px; text-decoration-color: #a7c7cf; }
 .secondary-publication { margin-top: 1.9rem; padding-top: 1.65rem; border-top: 1px solid #7596a2; }
 .secondary-publication h3 { max-width: 39ch; font-size: clamp(1.45rem, 2.6vw, 2.15rem); }
+.publication-profile { margin-top: 1.4rem; }
 .actions { margin-top: .5rem; }
 .actions a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: .94rem; font-weight: 600; }
 .resource-section { background: var(--white); }
@@ -144,6 +138,8 @@ img { display: block; height: auto; max-width: 100%; }
 .resource-entry:last-child { border-bottom: 1px solid var(--rule); }
 .resource-name, .resource-evidence { color: var(--muted); font-size: .94rem; line-height: 1.5; }
 .resource-name { margin-top: .45rem; }
+.resource-status { font-weight: 600; }
+.resource-status + .resource-evidence { margin-top: .15rem; }
 .about-section { background: var(--blue-wash); }
 .bio { max-width: 65ch; }
 
@@ -167,7 +163,7 @@ img { display: block; height: auto; max-width: 100%; }
 }
 .pub-head { grid-column: 1 / -1; padding-bottom: 2rem; border-bottom: 2px solid var(--navy); }
 .crumb { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
-.pub-head h1 { max-width: 25ch; margin-block: .25rem .85rem; font-size: clamp(2.2rem, 5.6vw, 4.7rem); letter-spacing: -.03em; }
+.pub-head h1 { max-width: 34ch; margin-block: .25rem .85rem; font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.03em; }
 .authors, .pub-meta { color: var(--muted); }
 .pub-meta { font-size: .94rem; }
 .rail-quick { grid-column: 1 / -1; padding-block: 1.35rem; border-bottom: 1px solid var(--rule); }
@@ -227,20 +223,20 @@ img { display: block; height: auto; max-width: 100%; }
 
 @media (max-width: 36rem) {
   .site-header .wrap { gap: 0 .3rem; }
-  .site-nav ul { gap: 0 .8rem; }
-  .site-nav a { font-size: .88rem; }
+  .site-nav ul { justify-content: space-between; gap: 0 .2rem; }
+  .site-nav .nav-home { display: none; }
+  .site-nav a { font-size: clamp(.84rem, 4vw, .88rem); }
   .lang a { min-width: 2.05rem; }
   .hero { grid-template-columns: minmax(0, 1fr) auto; gap: .8rem; align-items: start; padding-block: 1.9rem 2.25rem; }
   .hero-copy { display: contents; }
   .hero h1 { grid-column: 1; grid-row: 1; align-self: center; font-size: clamp(2.4rem, 8.8vw, 3.4rem); }
-  .portrait-field { grid-column: 2; grid-row: 1; width: clamp(4.7rem, 23vw, 7rem); padding: .4rem .4rem .4rem 0; border-bottom-width: 3px; }
+  .portrait-field { grid-column: 2; grid-row: 1; width: clamp(4.7rem, 23vw, 7rem); }
   .hero-lead, .affiliations, .hero-links { grid-column: 1 / -1; margin-top: 0; }
   .hero-lead { max-width: 30ch; line-height: 1.32; }
   .hero-links { margin-top: .2rem; }
   .research-entry, .resource-entry { grid-template-columns: minmax(0, 1fr); padding-block: 1.1rem; }
   .footer-layout, .site-footer .wrap:not(.footer-layout) { grid-template-columns: minmax(0, 1fr); }
   .pub-page { display: block; }
-  .pub-head h1 { font-size: clamp(2rem, 8.1vw, 2.85rem); }
   .rail-quick .btns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
   .rail-more { padding-top: 1.2rem; }
   .rail-more .facts, .keyfacts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .65rem; }
@@ -248,5 +244,5 @@ img { display: block; height: auto; max-width: 100%; }
 }
 
 @media (forced-colors: active) {
-  .btn--primary, .portrait-field { border: 1px solid ButtonText; }
+  .btn--primary { border: 1px solid ButtonText; }
 }

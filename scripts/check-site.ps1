@@ -12,6 +12,25 @@ $htmlFiles = @(
     Where-Object { -not $_.FullName.StartsWith($assetsRoot, [System.StringComparison]::OrdinalIgnoreCase) }
 )
 
+function Get-RenderedTextEncodingErrors([string]$Html) {
+  $body = [regex]::Match($Html, '(?is)<body\b[^>]*>(.*?)</body\s*>').Groups[1].Value
+  $body = $body -replace '(?is)<!--.*?-->|<(script|style|template)\b[^>]*>.*?</\1\s*>', ''
+  # Separate block text while preserving words split across inline elements.
+  $body = $body -replace '(?i)</?(?:p|div|li|h[1-6]|header|nav|main|section|article|footer|dt|dd|pre|br|summary|details)\b', ' $0'
+  $body = [System.Net.WebUtility]::HtmlDecode(($body -replace '<(?:[^<>"'']|"[^"]*"|''[^'']*'')+>', ''))
+  if ($body.Contains([char]0xFFFD)) {
+    'contains a Unicode replacement character (U+FFFD)'
+  }
+
+  # Attributes are already removed. Exclude query strings in URLs displayed as text, too.
+  $body = $body -replace '(?i)(?:https?://|www\.)[^\s<>?]+\?[^\s<>]*', ''
+  $body = $body -replace '(?<![\p{L}\p{N}])(?:/[^\s<>?]*)?\?(?=[\w.%~+-]+=)[^\s<>]*', ''
+  $questionMarkCorruption = '\?{2,}|[\p{L}\p{M}\p{N}]+\?[\p{L}\p{M}\p{N}]+|(?:^|[\s(])\?\p{L}+'
+  foreach ($match in [regex]::Matches($body, $questionMarkCorruption)) {
+    "contains probable question-mark corruption '$($match.Value)'"
+  }
+}
+
 if ($htmlFiles.Count -ne 5) {
   $failures.Add("Expected 5 rendered HTML pages; found $($htmlFiles.Count).")
 }
@@ -32,6 +51,9 @@ foreach ($file in $htmlFiles) {
   if ($html -match 'href="#"') {
     $failures.Add("${relative}: contains an empty placeholder link.")
   }
+  foreach ($encodingError in (Get-RenderedTextEncodingErrors $html)) {
+    $failures.Add("${relative}: $encodingError.")
+  }
 
   $references = [regex]::Matches($html, '(?:href|src)="([^"]+)"', 'IgnoreCase')
   foreach ($reference in $references) {
@@ -41,7 +63,7 @@ foreach ($file in $htmlFiles) {
     }
 
     $parts = $url -split '#', 2
-    $pathPart = $parts[0]
+    $pathPart = ($parts[0] -split '\?', 2)[0]
     $fragment = if ($parts.Count -gt 1) { $parts[1] } else { '' }
 
     if ([string]::IsNullOrWhiteSpace($pathPart)) {
@@ -178,4 +200,4 @@ if ($failures.Count -gt 0) {
   exit 1
 }
 
-Write-Host "All checks passed: $($htmlFiles.Count) pages, local files and anchors, localized navigation, metadata, sitemap, DOI and resource links, publication content order."
+Write-Host "All checks passed: $($htmlFiles.Count) pages, rendered text encoding, local files and anchors, localized navigation, metadata, sitemap, DOI and resource links, publication content order."

@@ -11,22 +11,22 @@ format:
 <a class="skip" href="#main">Ana içeriğe geç</a>
 <header class="site-header">
   <div class="wrap masthead">
-    <a class="brand" href="./" aria-label="Ana sayfa">Mehmet Ceylan</a>
+    <a class="brand" href="./">Mehmet Ceylan</a>
+    <nav class="lang" aria-label="Site dili">
+      <ul>
+          <li><a href=".././" lang="en" hreflang="en" aria-label="EN · English">EN</a></li>
+          <li><a href="./" lang="tr" hreflang="tr" aria-label="TR · Türkçe" aria-current="true">TR</a></li>
+          <li><a href="../es/" lang="es" hreflang="es" aria-label="ES · Español">ES</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="中文 · 简体中文">中文</a></li>
+      </ul>
+    </nav>
     <nav class="site-nav" aria-label="Ana menü">
       <ul>
-          <li><a href="./" aria-current="page">Ana sayfa</a></li>
+          <li class="nav-home"><a href="./" aria-current="page">Ana sayfa</a></li>
           <li><a href="#research">Araştırma</a></li>
           <li><a href="#featured">Yayınlar</a></li>
           <li><a href="#resources">Kaynaklar</a></li>
           <li><a href="#about">Hakkımda</a></li>
-      </ul>
-    </nav>
-    <nav class="lang" aria-label="Site dili">
-      <ul>
-          <li><a href=".././" lang="en" hreflang="en" aria-label="English">EN</a></li>
-          <li><a href="./" lang="tr" hreflang="tr" aria-label="Türkçe" aria-current="true">TR</a></li>
-          <li><a href="../es/" lang="es" hreflang="es" aria-label="Español">ES</a></li>
-          <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a></li>
       </ul>
     </nav>
   </div>
@@ -35,7 +35,7 @@ format:
   <section class="hero wrap" aria-labelledby="name">
     <div class="hero-copy">
       <h1 id="name">Mehmet Ceylan</h1>
-      <p class="hero-lead">Beden eğitimi dersinde öğrencilerin neler hissettiğini ve öğretimin öğrencilerin motivasyonu ve derse katılımıyla nasıl ilişkili olduğunu araştırıyorum.</p>
+      <p class="hero-lead">Öğrencilerin beden eğitimi dersinde yaşadığı keyif, gurur, sıkılma ve kaygıyı, ayrıca öğretmenlerin sunduğu çeşitliliğin öğrencilerin motivasyonu ve derse katılımıyla nasıl ilişkili olduğunu araştırıyorum.</p>
       <ul class="affiliations">
         <li>Araştırma Görevlisi, Kırıkkale Üniversitesi</li>
         <li>Misafir Araştırmacı, Wyoming Üniversitesi, 2026–2027</li>
@@ -58,21 +58,21 @@ format:
           <h3>Beden eğitiminde duygular</h3>
           <div>
             <p>Öğrencilerin ne zaman keyif, gurur, sıkılma veya kaygı yaşadığını ve bu duyguların derste algıladıkları kontrol ve derse verdikleri değerle ilişkisini inceliyorum.</p>
-            <a href="#pub-aeq-pe-es" class="text-link">AEQ-PE-ES ?al??mas?</a>
+            <a href="#pub-aeq-pe-es" class="text-link">AEQ-PE-ES çalışması</a>
           </div>
         </li>
         <li class="research-entry">
           <h3>Öğretimde çeşitlilik</h3>
           <div>
             <p>Görevleri, ekipmanı ve grupları değiştirmenin motivasyon ve katılımla nasıl ilişkili olduğunu araştırıyorum. Ayrıca çeşitliliğin özerklik, yeterlik ve ilişkili olmanın yanında temel bir psikolojik ihtiyaç olarak işlev görüp görmediğini inceliyorum.</p>
-            <a href="#measure-vsos-pe" class="text-link">VSOS-PE g?zlem arac?</a>
+            <a href="#measure-vsos-pe" class="text-link">VSOS-PE gözlem aracı</a>
           </div>
         </li>
         <li class="research-entry">
           <h3>Duyguları ve öğretimi ölçmek</h3>
           <div>
             <p>Beden eğitimi için ölçekler uyarlıyor ve gözlem araçları geliştiriyorum. Yayımlanan ölçeklerden biri, 3. ve 4. sınıf öğrencilerinin derste ne hissettiklerini görsel destekle ifade etmelerine yardımcı oluyor.</p>
-            <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES ?l?e?i</a>
+            <a href="#measure-aeq-pe-es" class="text-link">AEQ-PE-ES ölçeği</a>
           </div>
         </li>
       </ul>
@@ -81,7 +81,7 @@ format:
 
   <section id="featured" class="publication-section" aria-labelledby="h-featured">
     <div class="wrap section-layout">
-      <h2 id="h-featured">Yayınlar</h2>
+      <h2 id="h-featured">Seçilmiş yayınlar</h2>
       <div class="section-list">
         <article id="pub-aeq-pe-es" class="featured-publication">
           <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
@@ -90,16 +90,17 @@ format:
           <div class="actions">
             <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a>
             <a href="https://doi.org/10.21449/ijate.1730488">Dergi makalesi (DOI)</a>
-            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">At?f bilgisi</a>
+            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">Atıf bilgisi (İngilizce)</a>
             <a href="https://osf.io/85q9w/">OSF’de veri ve materyaller</a>
           </div>
         </article>
         <article class="secondary-publication">
           <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Journal of Sport Sciences Research</span>, 9(2), 2024</p>
-          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education (AEQ-PE) to the Turkish language</h3>
+          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education <span class="nowrap">(AEQ-PE)</span> to the Turkish language</h3>
           <p>Beden eğitiminde başarı duygularını ölçen bir ölçeği Türkçeye uyarladık.</p>
           <div class="actions"><a href="https://doi.org/10.25307/jssr.1416025">Türkçe uyarlama makalesini oku</a></div>
         </article>
+        <p class="publication-profile"><a class="text-link" href="https://orcid.org/0000-0003-0291-4247">ORCID’deki yayın listesi</a></p>
       </div>
     </div>
   </section>
@@ -112,15 +113,17 @@ format:
           <div><h3>AEQ-PE-ES</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education-Elementary School</p></div>
           <div>
             <p>Beden eğitiminde keyif, kaygı ve sıkılma. 3. ve 4. sınıflar için görsel destekli.</p>
-            <p class="resource-evidence">2026’da yayımlandı. Geçerlik çalışmasına 3. ve 4. sınıftan 772 çocuk katıldı.</p>
-            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">AEQ-PE-ES için Ek 1’i aç</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale ?zeti (?ngilizce)</a></div>
+            <p class="resource-status">Türkçe sürüm · Geçerlik çalışması 2026’da yayımlandı</p>
+            <p class="resource-evidence">Geçerlik çalışmasına 3. ve 4. sınıftan 772 çocuk katıldı.</p>
+            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">AEQ-PE-ES için Ek 1’i aç</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Makale özeti (İngilizce)</a></div>
           </div>
         </li>
         <li id="measure-aeq-pe-turkish" class="resource-entry">
           <div><h3>AEQ-PE</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education</p></div>
           <div>
             <p>Beden eğitiminde başarı duyguları. Fierro-Suero, Almagro ve Sáenz-López’in ölçeğinin Türkçe uyarlaması.</p>
-            <p class="resource-evidence">2024’te yayımlandı. Geçerlik kanıtı Türkçe sürüme aittir.</p>
+            <p class="resource-status">Türkçe uyarlama · Geçerlik çalışması 2024’te yayımlandı</p>
+            <p class="resource-evidence">Geçerlik kanıtı Türkçe sürüme aittir.</p>
             <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">Türkçe AEQ-PE için Ek 1’i aç</a>
           </div>
         </li>
@@ -128,7 +131,8 @@ format:
           <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
           <div>
             <p>Beden eğitimi öğretmenlerinin derslerde etkinlik ve görevleri nasıl çeşitlendirdiğinin yapılandırılmış gözlemi.</p>
-            <p class="resource-evidence">Pilot sürüm geliştirme aşamasında. Geçerliği henüz gösterilmedi ve kullanıma açık değil.</p>
+            <p class="resource-status">Geliştirme aşamasında · Kullanıma açık değil</p>
+            <p class="resource-evidence">Pilot sürümün geçerliği henüz gösterilmedi.</p>
 
           </div>
         </li>

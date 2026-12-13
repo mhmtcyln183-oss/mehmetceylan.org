@@ -11,22 +11,22 @@ format:
 <a class="skip" href="#main">Ir al contenido principal</a>
 <header class="site-header">
   <div class="wrap masthead">
-    <a class="brand" href="./" aria-label="Inicio">Mehmet Ceylan</a>
+    <a class="brand" href="./">Mehmet Ceylan</a>
+    <nav class="lang" aria-label="Idioma del sitio">
+      <ul>
+          <li><a href=".././" lang="en" hreflang="en" aria-label="EN · English">EN</a></li>
+          <li><a href="../tr/" lang="tr" hreflang="tr" aria-label="TR · Türkçe">TR</a></li>
+          <li><a href="./" lang="es" hreflang="es" aria-label="ES · Español" aria-current="true">ES</a></li>
+          <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="中文 · 简体中文">中文</a></li>
+      </ul>
+    </nav>
     <nav class="site-nav" aria-label="Navegación principal">
       <ul>
-          <li><a href="./" aria-current="page">Inicio</a></li>
+          <li class="nav-home"><a href="./" aria-current="page">Inicio</a></li>
           <li><a href="#research">Investigación</a></li>
           <li><a href="#featured">Publicaciones</a></li>
           <li><a href="#resources">Recursos</a></li>
           <li><a href="#about">Sobre mí</a></li>
-      </ul>
-    </nav>
-    <nav class="lang" aria-label="Idioma del sitio">
-      <ul>
-          <li><a href=".././" lang="en" hreflang="en" aria-label="English">EN</a></li>
-          <li><a href="../tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></li>
-          <li><a href="./" lang="es" hreflang="es" aria-label="Español" aria-current="true">ES</a></li>
-          <li><a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-label="简体中文">中文</a></li>
       </ul>
     </nav>
   </div>
@@ -35,7 +35,7 @@ format:
   <section class="hero wrap" aria-labelledby="name">
     <div class="hero-copy">
       <h1 id="name">Mehmet Ceylan</h1>
-      <p class="hero-lead">Estudio cómo se siente el alumnado en educación física y cómo se relaciona la enseñanza con su motivación y participación.</p>
+      <p class="hero-lead">Estudio el disfrute, el orgullo, el aburrimiento y la ansiedad en las clases de educación física, y cómo la variedad que ofrece el profesorado se relaciona con la motivación y la participación del alumnado.</p>
       <ul class="affiliations">
         <li>Investigador asistente, Universidad de Kırıkkale</li>
         <li>Investigador visitante, Universidad de Wyoming, 2026–2027</li>
@@ -65,7 +65,7 @@ format:
           <h3>Variedad en la enseñanza</h3>
           <div>
             <p>Estudio cómo se relacionan los cambios de tareas, materiales y agrupamientos con la motivación y la participación. También investigo si la variedad funciona como una necesidad psicológica básica, junto con la autonomía, la competencia y la vinculación.</p>
-            <a href="#measure-vsos-pe" class="text-link">Herramienta de observaci?n VSOS-PE</a>
+            <a href="#measure-vsos-pe" class="text-link">Herramienta de observación VSOS-PE</a>
           </div>
         </li>
         <li class="research-entry">
@@ -81,7 +81,7 @@ format:
 
   <section id="featured" class="publication-section" aria-labelledby="h-featured">
     <div class="wrap section-layout">
-      <h2 id="h-featured">Publicaciones</h2>
+      <h2 id="h-featured">Publicaciones seleccionadas</h2>
       <div class="section-list">
         <article id="pub-aeq-pe-es" class="featured-publication">
           <p class="publication-meta">M. Ceylan, K. Ceylan, O. Yoncalık · <span lang="en">International Journal of Assessment Tools in Education</span>, 13(3), 2026</p>
@@ -90,16 +90,17 @@ format:
           <div class="actions">
             <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a>
             <a href="https://doi.org/10.21449/ijate.1730488">Artículo en la revista (DOI)</a>
-            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">C?mo citar</a>
+            <a href="../publications/aeq-pe-elementary/#cite" hreflang="en">Cómo citar (en inglés)</a>
             <a href="https://osf.io/85q9w/">Datos y materiales en OSF</a>
           </div>
         </article>
         <article class="secondary-publication">
           <p class="publication-meta">M. Ceylan, Ü. Karlı · <span lang="en">Journal of Sport Sciences Research</span>, 9(2), 2024</p>
-          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education (AEQ-PE) to the Turkish language</h3>
+          <h3 lang="en">Adaptation of the achievement emotions questionnaire for physical education <span class="nowrap">(AEQ-PE)</span> to the Turkish language</h3>
           <p>Adaptamos al turco un cuestionario sobre emociones de logro en educación física.</p>
           <div class="actions"><a href="https://doi.org/10.25307/jssr.1416025">Leer el artículo sobre la adaptación al turco</a></div>
         </article>
+        <p class="publication-profile"><a class="text-link" href="https://orcid.org/0000-0003-0291-4247">Lista de publicaciones en ORCID</a></p>
       </div>
     </div>
   </section>
@@ -109,18 +110,20 @@ format:
       <h2 id="h-resources">Recursos</h2>
       <ul class="section-list">
         <li id="measure-aeq-pe-es" class="resource-entry">
-          <div><h3>AEQ-PE-ES</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education-Elementary School</p></div>
+          <div><h3>AEQ-PE-ES</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education-Elementary School</p><p class="resource-name">ES son las siglas de <span lang="en">Elementary School</span> (educación primaria).</p></div>
           <div>
             <p>Disfrute, ansiedad y aburrimiento en educación física, con apoyos visuales para 3.º y 4.º de primaria.</p>
-            <p class="resource-evidence">Publicado en 2026. El estudio de validación incluyó a 772 escolares de esos dos cursos.</p>
-            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Abrir el apéndice 1 del AEQ-PE-ES</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del art?culo (en ingl?s)</a></div>
+            <p class="resource-status">Versión en turco · Estudio de validación publicado en 2026</p>
+            <p class="resource-evidence">El estudio de validación incluyó a 772 escolares de esos dos cursos.</p>
+            <div class="actions"><a href="https://dergipark.org.tr/en/download/article-file/5005173#page=15">Abrir el apéndice 1 del AEQ-PE-ES</a> <a href="../publications/aeq-pe-elementary/" hreflang="en">Resumen del artículo (en inglés)</a></div>
           </div>
         </li>
         <li id="measure-aeq-pe-turkish" class="resource-entry">
           <div><h3>AEQ-PE</h3><p class="resource-name" lang="en">Achievement Emotions Questionnaire for Physical Education</p></div>
           <div>
             <p>Emociones de logro en educación física. Adaptación al turco del cuestionario de Fierro-Suero, Almagro y Sáenz-López.</p>
-            <p class="resource-evidence">Publicado en 2024. La evidencia de validez corresponde a la versión en turco.</p>
+            <p class="resource-status">Adaptación al turco · Estudio de validación publicado en 2024</p>
+            <p class="resource-evidence">La evidencia de validez corresponde a la versión en turco.</p>
             <a href="https://dergipark.org.tr/tr/download/article-file/3644916#page=17" class="text-link">Abrir el apéndice 1 del AEQ-PE en turco</a>
           </div>
         </li>
@@ -128,7 +131,8 @@ format:
           <div><h3>VSOS-PE</h3><p class="resource-name" lang="en">Variety Support Observation System for Physical Education</p></div>
           <div>
             <p>Observación estructurada de cómo el profesorado varía las actividades y las tareas en educación física.</p>
-            <p class="resource-evidence">Versión piloto en desarrollo, pendiente de validación y aún no disponible para su uso.</p>
+            <p class="resource-status">En desarrollo · Aún no disponible</p>
+            <p class="resource-evidence">La versión piloto está pendiente de validación.</p>
 
           </div>
         </li>
@@ -141,7 +145,7 @@ format:
       <h2 id="h-now">Sobre mí</h2>
       <div class="bio">
         <p>Soy investigador asistente en el Departamento de Enseñanza de la Educación Física y el Deporte, en la Facultad de Ciencias del Deporte de la Universidad de Kırıkkale.</p>
-        <p>Entre agosto de 2026 y abril de 2027 soy investigador visitante en la División de Kinesiología y Salud de la Universidad de Wyoming, donde trabajo con el Dr. Kelly L. Simonton. Mi estancia cuenta con el apoyo de la beca TÜBİTAK 2214-A para investigación doctoral internacional.</p>
+        <p>Entre agosto de 2026 y abril de 2027 soy investigador visitante en la División de Kinesiología y Salud de la Universidad de Wyoming, donde trabajo con Kelly L. Simonton. Mi estancia cuenta con el apoyo de la beca TÜBİTAK 2214-A para investigación doctoral internacional.</p>
         <p>Pueden escribirme tanto investigadores como docentes de educación física interesados en las emociones de logro, la variedad en la enseñanza o la adaptación de instrumentos a otras lenguas.</p>
       </div>
     </div>
