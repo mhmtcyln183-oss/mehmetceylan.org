@@ -190,6 +190,7 @@ ${switcher}
         <li><a href="./" aria-current="page">${l.nav[2]}</a></li>
         <li><a href="../#resources">${l.nav[3]}</a></li>
         <li><a href="../#about">${l.nav[4]}</a></li>
+        <li><a href="https://vsos-pe.mhmtcyln183.workers.dev/">VSOS-PE</a></li>
       </ul>
     </nav>
   </div>
